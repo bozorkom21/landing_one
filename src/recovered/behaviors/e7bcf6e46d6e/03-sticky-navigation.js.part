@@ -1,0 +1,27 @@
+/* ============================================================
+     3 · sticky nav + in-page section spy
+     ============================================================ */
+  var nav = document.getElementById('nav');
+  var navLinks = $$('.nav-links a');
+
+  /* getElementById, not querySelector — an inner page's nav points at
+     other documents, and those hrefs are not valid selectors */
+  var navTargets = navLinks.map(function (a) {
+    var h = a.getAttribute('href') || '';
+    return h.charAt(0) === '#' ? document.getElementById(h.slice(1)) : null;
+  });
+
+  /* only the landing page has sections to track; elsewhere the active
+     item is rendered into the markup and must not be overwritten */
+  var navSpy = navTargets.filter(Boolean).length > 0;
+
+  function updateNav() {
+    if (!navSpy) return;
+    var best = 0;
+    navTargets.forEach(function (t, i) {
+      if (t && t.getBoundingClientRect().top <= 140) best = i;
+    });
+    navLinks.forEach(function (a, i) { a.classList.toggle('is-active', i === best); });
+  }
+
+  

@@ -1,0 +1,49 @@
+name: Recovery audit and build
+on:
+  push:
+    branches: ['recovery/source-reconstruction']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Capture production and source maps
+        run: python3 scripts/capture.py
+      - name: Inventory summary
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('recovery/capture/inventory.json')
+          if p.exists():
+              rows=json.loads(p.read_text())
+              for r in rows:
+                  print(r.get('status', 'ERROR'),r['url'],r.get('mime',''),r.get('bytes',0),len(r.get('sources',[])),r.get('error',''))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: production-capture
+          path: recovery/capture/
+          retention-days: 7
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npx tsc --noEmit
+      - run: npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vite-build
+          path: dist/
+          retention-days: 7

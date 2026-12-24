@@ -1,0 +1,2 @@
+import { original } from '../../config/site';
+export default function Header(){return <header className="shell nav"><a className="brand" href="/">cadence</a><nav aria-label="Main"><a href="#product">Product</a><a href="#workflow">How it works</a><a href="#customers">Customers</a><a href={original('/pricing')}>Pricing</a></nav><div className="actions"><a href="#demo">Watch demo</a><a className="button" href={original('/pricing#start')}>Log in</a></div></header>}

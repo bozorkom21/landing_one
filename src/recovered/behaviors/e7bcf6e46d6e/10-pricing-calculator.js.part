@@ -1,0 +1,66 @@
+/* ============================================================
+     10 · pricing — billing period + usage estimator
+     ============================================================ */
+  (function pricing() {
+    var slider = document.getElementById('calcRange');
+    var sw = $('.switch');
+    if (!$('.tiers') && !slider) return;
+
+    /* one source of truth for both the tier cards and the slider */
+    var STEPS = [
+      { ev: 100000,    plan: 'Free',       m: 0 },
+      { ev: 250000,    plan: 'Team',       m: 59 },
+      { ev: 500000,    plan: 'Team',       m: 59 },
+      { ev: 1000000,   plan: 'Team',       m: 85 },
+      { ev: 2000000,   plan: 'Team',       m: 119 },
+      { ev: 5000000,   plan: 'Business',   m: 229 },
+      { ev: 10000000,  plan: 'Business',   m: 319 },
+      { ev: 25000000,  plan: 'Business',   m: 545 },
+      { ev: 50000000,  plan: 'Enterprise', m: null },
+      { ev: 100000000, plan: 'Enterprise', m: null }
+    ];
+    var yearly = true;
+
+    function evLabel(n) {
+      if (n >= 1000000) return (n / 1000000).toFixed(n % 1000000 ? 1 : 0) + 'M';
+      return Math.round(n / 1000) + 'k';
+    }
+
+    function paintTiers() {
+      $$('[data-m]').forEach(function (el) {
+        el.textContent = '$' + el.getAttribute(yearly ? 'data-y' : 'data-m');
+      });
+      $$('[data-period]').forEach(function (el) {
+        el.textContent = yearly ? '/mo · billed yearly' : '/mo · billed monthly';
+      });
+    }
+
+    function paintCalc() {
+      if (!slider) return;
+      var s = STEPS[+slider.value] || STEPS[0];
+      var out = document.getElementById('calcPrice');
+      var plan = document.getElementById('calcPlan');
+      var ev = document.getElementById('calcEvents');
+      if (ev) ev.textContent = evLabel(s.ev) + ' events / month';
+      if (plan) plan.textContent = s.plan + ' plan';
+      if (!out) return;
+      out.textContent = s.m === null ? "Let's talk" : '$' + (yearly ? Math.round(s.m * 0.8) : s.m);
+    }
+
+    if (sw) {
+      sw.addEventListener('click', function (e) {
+        var b = e.target.closest('button');
+        if (!b) return;
+        yearly = b.getAttribute('data-bill') === 'year';
+        $$('button', sw).forEach(function (x) { x.classList.toggle('on', x === b); });
+        paintTiers();
+        paintCalc();
+      });
+    }
+    if (slider) slider.addEventListener('input', paintCalc);
+
+    paintTiers();
+    paintCalc();
+  })();
+
+  

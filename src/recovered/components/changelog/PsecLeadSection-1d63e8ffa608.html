@@ -1,0 +1,125 @@
+<section class="psec lead">
+  <div class="wrap">
+    <div class="chips" data-reveal>
+      <button class="chip-f on" data-filter="all" type="button">All</button>
+      <button class="chip-f" data-filter="feature" type="button">Features</button>
+      <button class="chip-f" data-filter="improved" type="button">Improvements</button>
+      <button class="chip-f" data-filter="fixed" type="button">Fixes</button>
+    </div>
+
+    <div class="log">
+
+      <article class="entry" data-tags="feature improved" data-reveal>
+        <div class="entry-meta"><span class="ver">v2.4</span><span class="entry-date">4 August 2026</span><span class="tag feature">Feature</span></div>
+        <div class="entry-body">
+          <h3>Session replay</h3>
+          <p>Jump from any funnel step straight into the sessions behind it. Replay is off until you turn it on per project, and every input is masked before it leaves the browser.</p>
+          <ul class="bullets">
+            <li><b>Drop-off to replay</b> — click a funnel step, get the twenty most representative sessions that failed it</li>
+            <li><b>Masking by default</b> — inputs, tokens and anything matching a PII pattern never leave the client</li>
+            <li><b>Console and network</b> captured alongside the DOM, so a rage-click has context</li>
+            <li>Retention for recordings is separate from event retention and defaults to 30 days</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="entry" data-tags="feature improved" data-reveal>
+        <div class="entry-meta"><span class="ver">v2.3</span><span class="entry-date">14 July 2026</span><span class="tag feature">Feature</span></div>
+        <div class="entry-body">
+          <h3>Warehouse sync goes two-way</h3>
+          <p>Cadence could always read modelled tables. It can now push cohorts back down, so the segment you defined here is the same segment your lifecycle emails use.</p>
+          <ul class="bullets">
+            <li><b>Reverse sync</b> to Snowflake, BigQuery and Redshift on a 15-minute schedule</li>
+            <li><b>Column mapping UI</b> instead of the YAML file we asked you to write before</li>
+            <li>Sync failures now raise an alert rather than silently retrying for a day</li>
+            <li>Median full-refresh time on a 40M-row table dropped from 22 to 6 minutes</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="entry" data-tags="improved fixed" data-reveal>
+        <div class="entry-meta"><span class="ver">v2.2</span><span class="entry-date">23 June 2026</span><span class="tag improved">Improved</span></div>
+        <div class="entry-body">
+          <h3>Funnels got about three times faster</h3>
+          <p>We rewrote the funnel executor to evaluate steps in a single pass instead of one scan per step. Nothing changed in the UI; the numbers just arrive sooner.</p>
+          <ul class="bullets">
+            <li>p95 funnel query on 8B rows: <b>4.1s &rarr; 1.4s</b></li>
+            <li>Breakdowns no longer multiply query time by the number of segments</li>
+            <li>Fixed a case where a funnel with a 1-day window counted an event twice across midnight in non-UTC workspaces</li>
+            <li>Fixed the CSV export dropping the final row when the result was exactly 10,000 rows</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="entry" data-tags="feature" data-reveal>
+        <div class="entry-meta"><span class="ver">v2.1</span><span class="entry-date">2 June 2026</span><span class="tag feature">Feature</span></div>
+        <div class="entry-body">
+          <h3>Metric library, with owners</h3>
+          <p>Definitions moved out of individual dashboards and into one library. Each metric has a description, an owner and a version history, and every chart that reads it updates when the definition changes.</p>
+          <ul class="bullets">
+            <li><b>Ownership</b> — a person or a team, shown on every chart that uses the metric</li>
+            <li><b>Version history</b> with a diff, so "the number changed" has an answer</li>
+            <li><b>Deprecation</b> — mark a metric stale and everyone reading it gets told once</li>
+            <li>Search across 200+ metrics with fuzzy matching on descriptions, not just names</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="entry" data-tags="feature improved" data-reveal>
+        <div class="entry-meta"><span class="ver">v2.0</span><span class="entry-date">12 May 2026</span><span class="tag feature">Feature</span></div>
+        <div class="entry-body">
+          <h3>Cadence 2.0</h3>
+          <p>A year of work: a new storage engine, plain-English queries, and an interface that finally fits on a laptop screen without horizontal scrolling.</p>
+          <ul class="bullets">
+            <li><b>New columnar engine</b> — no pre-aggregation to maintain, no sampling above any row count</li>
+            <li><b>Plain-English queries</b> with the generated SQL always visible</li>
+            <li><b>Redesigned workspace</b> — one navigation model instead of the three we had grown</li>
+            <li>Migration ran automatically overnight for every workspace, with no downtime</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="entry" data-tags="feature fixed" data-reveal>
+        <div class="entry-meta"><span class="ver">v1.9</span><span class="entry-date">21 April 2026</span><span class="tag feature">Feature</span></div>
+        <div class="entry-body">
+          <h3>Alert digests and quiet hours</h3>
+          <p>Alerts were too loud. They now batch into a single message per channel per window, and respect the working hours you set per team.</p>
+          <ul class="bullets">
+            <li><b>Digest mode</b> — one grouped message instead of nine at 03:00</li>
+            <li><b>Quiet hours</b> per channel, with an override for anything marked critical</li>
+            <li>Seasonality model now learns weekly rhythm, so Monday spikes stop firing</li>
+            <li>Fixed alerts re-firing after a workspace timezone change</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="entry" data-tags="improved fixed" data-reveal>
+        <div class="entry-meta"><span class="ver">v1.8</span><span class="entry-date">30 March 2026</span><span class="tag improved">Improved</span></div>
+        <div class="entry-body">
+          <h3>Mobile SDK v3</h3>
+          <p>Smaller, quieter and much better behaved on a bad connection. Both platforms now share one queueing implementation.</p>
+          <ul class="bullets">
+            <li>iOS binary size down <b>38%</b>; Android method count down <b>41%</b></li>
+            <li>Offline queue persists across cold starts and flushes in order</li>
+            <li>Battery impact in a 30-minute session measured at under 0.4%</li>
+            <li>Fixed duplicate <code>app_open</code> events when the app resumed from a push notification</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="entry" data-tags="feature" data-reveal>
+        <div class="entry-meta"><span class="ver">v1.7</span><span class="entry-date">9 March 2026</span><span class="tag feature">Feature</span></div>
+        <div class="entry-body">
+          <h3>Paths</h3>
+          <p>See the routes people actually take instead of the one you designed. Start from any event, walk forwards or backwards, and collapse repeated steps.</p>
+          <ul class="bullets">
+            <li>Forward and reverse paths from any starting event</li>
+            <li>Collapse loops, so twelve searches in a row read as one step</li>
+            <li>Click any branch to open the users behind it as a cohort</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>

@@ -1,0 +1,14 @@
+/* ============================================================
+     14 · demo forms — there is no backend behind this site
+     ============================================================ */
+  $$('form[data-demo]').forEach(function (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var btn = form.querySelector('button[type=submit]') || form.querySelector('button');
+      if (!btn || btn.dataset.done) return;
+      btn.dataset.done = '1';
+      btn.textContent = form.getAttribute('data-demo');
+    });
+  });
+
+  

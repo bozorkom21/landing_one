@@ -1,0 +1,364 @@
+[
+  {
+    "url": "https://cadence-55bab1.webflow.io/",
+    "status": 200,
+    "final_url": "https://cadence-55bab1.webflow.io/",
+    "mime": "text/html",
+    "bytes": 127820,
+    "file": "raw/898641f009b41808e645.bin",
+    "sha256": "2fb4a06f9aba1de551b46bfd60f1850cea38745abddaeb650e2c0d4b4dfea621",
+    "archive_path": "pages/index.html"
+  },
+  {
+    "url": "https://cadence-55bab1.webflow.io/features",
+    "status": 200,
+    "final_url": "https://cadence-55bab1.webflow.io/features",
+    "mime": "text/html",
+    "bytes": 115951,
+    "file": "raw/1f8ec2273c44d704e8b3.bin",
+    "sha256": "9bbdb16658b8e076d2c7ca0ffd5ec2e00b8e4264ef4246843a855566d7e6731a",
+    "archive_path": "pages/features.html"
+  },
+  {
+    "url": "https://cadence-55bab1.webflow.io/how-it-works",
+    "status": 200,
+    "final_url": "https://cadence-55bab1.webflow.io/how-it-works",
+    "mime": "text/html",
+    "bytes": 115566,
+    "file": "raw/2816a3f9d33ae8e9f4fd.bin",
+    "sha256": "f23240546e4d96a570277afc37d81b20084c199bff20f282ce6e8b34724b7330",
+    "archive_path": "pages/how-it-works.html"
+  },
+  {
+    "url": "https://cadence-55bab1.webflow.io/pricing",
+    "status": 200,
+    "final_url": "https://cadence-55bab1.webflow.io/pricing",
+    "mime": "text/html",
+    "bytes": 117485,
+    "file": "raw/d63a4af9ee320eee4a9e.bin",
+    "sha256": "0e2a0e9654e112127cb7f78a0beb7200adeca40a293722fdfe2bfd3fac516eb1",
+    "archive_path": "pages/pricing.html"
+  },
+  {
+    "url": "https://cadence-55bab1.webflow.io/changelog",
+    "status": 200,
+    "final_url": "https://cadence-55bab1.webflow.io/changelog",
+    "mime": "text/html",
+    "bytes": 111866,
+    "file": "raw/488c7df6e8875202c2c7.bin",
+    "sha256": "cc5c142d14b614ea417909d21338963c0e198eabcca039bb1e9b13e5b1db1aba",
+    "archive_path": "pages/changelog.html"
+  },
+  {
+    "url": "https://cadence-55bab1.webflow.io/about",
+    "status": 200,
+    "final_url": "https://cadence-55bab1.webflow.io/about",
+    "mime": "text/html",
+    "bytes": 111359,
+    "file": "raw/bbe5b5d90946959f8fd8.bin",
+    "sha256": "e502505fd3077910a5787004a72c0d0c8dad37430bc5b44aa9047f67e0bc14f3",
+    "archive_path": "pages/about.html"
+  },
+  {
+    "url": "https://cadence-55bab1.webflow.io/careers",
+    "status": 200,
+    "final_url": "https://cadence-55bab1.webflow.io/careers",
+    "mime": "text/html",
+    "bytes": 111610,
+    "file": "raw/066c0d74f3c2c40ab247.bin",
+    "sha256": "7e371461f089f6024d631ef6d1198e47b94658f9c67bc7417021dc249f7b234b",
+    "archive_path": "pages/careers.html"
+  },
+  {
+    "url": "https://cadence-55bab1.webflow.io/blog",
+    "status": 200,
+    "final_url": "https://cadence-55bab1.webflow.io/blog",
+    "mime": "text/html",
+    "bytes": 110345,
+    "file": "raw/7e7c81553b4a68be0018.bin",
+    "sha256": "e35c767f709bbda9bceb8bf1657b372b165f92aeb08b621e8e30f32cbe6b4349",
+    "archive_path": "pages/blog.html"
+  },
+  {
+    "url": "https://cadence-55bab1.webflow.io/contact",
+    "status": 200,
+    "final_url": "https://cadence-55bab1.webflow.io/contact",
+    "mime": "text/html",
+    "bytes": 107717,
+    "file": "raw/53b218fbf6f917701d92.bin",
+    "sha256": "0fb8c1c925627067a0fe9f030751b1b0439302aca7c1807a404ffd82599e95be",
+    "archive_path": "pages/contact.html"
+  },
+  {
+    "url": "https://cadence-55bab1.webflow.io/docs",
+    "status": 200,
+    "final_url": "https://cadence-55bab1.webflow.io/docs",
+    "mime": "text/html",
+    "bytes": 115390,
+    "file": "raw/c569d8ba294ebebc10af.bin",
+    "sha256": "29116bcc70e2c5c61a4002359360937609421755b98c392f54cf0fd880c612cf",
+    "archive_path": "pages/docs.html"
+  },
+  {
+    "url": "https://cadence-55bab1.webflow.io/api",
+    "status": 200,
+    "final_url": "https://cadence-55bab1.webflow.io/api",
+    "mime": "text/html",
+    "bytes": 115966,
+    "file": "raw/b59b9018859c61afa30b.bin",
+    "sha256": "1e83e2267482b39ccfea480993f053a546e2ecc908c67b8d90c1285977fe416e",
+    "archive_path": "pages/api.html"
+  },
+  {
+    "url": "https://cadence-55bab1.webflow.io/status",
+    "status": 200,
+    "final_url": "https://cadence-55bab1.webflow.io/status",
+    "mime": "text/html",
+    "bytes": 108651,
+    "file": "raw/ea3b69d362d31e24c331.bin",
+    "sha256": "8095fe76c8ee3cf3021931f0caffceca12f35aea041fcdbea35dac3bfbe10cc4",
+    "archive_path": "pages/status.html"
+  },
+  {
+    "url": "https://cadence-55bab1.webflow.io/security",
+    "status": 200,
+    "final_url": "https://cadence-55bab1.webflow.io/security",
+    "mime": "text/html",
+    "bytes": 112384,
+    "file": "raw/22a8313c04f7e829b9c5.bin",
+    "sha256": "9498a948c7694815db000a95b04dd163e3ef39ef112b3cc3fc9669980bd13b8c",
+    "archive_path": "pages/security.html"
+  },
+  {
+    "url": "https://cadence-55bab1.webflow.io/privacy",
+    "status": 200,
+    "final_url": "https://cadence-55bab1.webflow.io/privacy",
+    "mime": "text/html",
+    "bytes": 111652,
+    "file": "raw/fe611da91eb82aee0b10.bin",
+    "sha256": "b65b9991c6dae03dd82853df25e7e316f56adc3d5f2fd7080ccaa5e1a049034d",
+    "archive_path": "pages/privacy.html"
+  },
+  {
+    "url": "https://cadence-55bab1.webflow.io/terms",
+    "status": 200,
+    "final_url": "https://cadence-55bab1.webflow.io/terms",
+    "mime": "text/html",
+    "bytes": 111200,
+    "file": "raw/1e410ab1664c10d1b1e2.bin",
+    "sha256": "a8d62b9f87073859dbc8b235c639f909890826a7960515f1b0a6ee966bff4b88",
+    "archive_path": "pages/terms.html"
+  },
+  {
+    "url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/css/cadence-55bab1.webflow.shared.a97d2c762.css",
+    "status": 200,
+    "final_url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/css/cadence-55bab1.webflow.shared.a97d2c762.css",
+    "mime": "text/css",
+    "bytes": 54744,
+    "file": "raw/fd8c40a9304adf4e9a15.css",
+    "sha256": "f67360bd49a5f49591dcae6bb58a00a39f79e58dc888fe408299e0374dc0139d",
+    "archive_path": "assets/cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/css/cadence-55bab1.webflow.shared.a97d2c762.css"
+  },
+  {
+    "url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babbf53902071690ec83a_cadence-source-p-women-23.jpg",
+    "status": 200,
+    "final_url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babbf53902071690ec83a_cadence-source-p-women-23.jpg",
+    "mime": "image/jpeg",
+    "bytes": 3614,
+    "file": "raw/10279c734d953abf5d32.jpg",
+    "sha256": "6ecccd31cdd8162ac4411c5a0061bcb68659d52644328be25cac6aac926dacbb",
+    "archive_path": "assets/cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babbf53902071690ec83a_cadence-source-p-women-23.jpg"
+  },
+  {
+    "url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babbc4db308b6bf7ec61f_cadence-source-p-men-1.jpg",
+    "status": 200,
+    "final_url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babbc4db308b6bf7ec61f_cadence-source-p-men-1.jpg",
+    "mime": "image/jpeg",
+    "bytes": 3598,
+    "file": "raw/0a0d677065fac7eead76.jpg",
+    "sha256": "b1f6209ae26207ebe11c243a659f0e5e15a0a48232261ecf3c05211a40af2225",
+    "archive_path": "assets/cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babbc4db308b6bf7ec61f_cadence-source-p-men-1.jpg"
+  },
+  {
+    "url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babc0e9b797422ffc2819_cadence-source-p-women-26.jpg",
+    "status": 200,
+    "final_url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babc0e9b797422ffc2819_cadence-source-p-women-26.jpg",
+    "mime": "image/jpeg",
+    "bytes": 4680,
+    "file": "raw/816625263d40caf4059c.jpg",
+    "sha256": "f90a38d15ecefa1704387dfba523d1c3e78b6344bcee586e0378e6af5e5f7cd0",
+    "archive_path": "assets/cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babc0e9b797422ffc2819_cadence-source-p-women-26.jpg"
+  },
+  {
+    "url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babbe1dcccecb02647008_cadence-source-p-women-21.jpg",
+    "status": 200,
+    "final_url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babbe1dcccecb02647008_cadence-source-p-women-21.jpg",
+    "mime": "image/jpeg",
+    "bytes": 3473,
+    "file": "raw/eb3d170f8239d9062065.jpg",
+    "sha256": "11d956f8b1bf14c55157948c614aab760383cc7685163ed43e25609c7c050266",
+    "archive_path": "assets/cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babbe1dcccecb02647008_cadence-source-p-women-21.jpg"
+  },
+  {
+    "url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babbd7b7eb8af77ee3506_cadence-source-p-men-15.jpg",
+    "status": 200,
+    "final_url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babbd7b7eb8af77ee3506_cadence-source-p-men-15.jpg",
+    "mime": "image/jpeg",
+    "bytes": 3805,
+    "file": "raw/09444c96425038680df8.jpg",
+    "sha256": "e86e44eaa9cb076c9d359973ce68af0e0cd85bb5dac2e72b259582941a57621b",
+    "archive_path": "assets/cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babbd7b7eb8af77ee3506_cadence-source-p-men-15.jpg"
+  },
+  {
+    "url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babc1c86a4d4e7ea19e20_cadence-source-p-women-6.jpg",
+    "status": 200,
+    "final_url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babc1c86a4d4e7ea19e20_cadence-source-p-women-6.jpg",
+    "mime": "image/jpeg",
+    "bytes": 6492,
+    "file": "raw/d5bf36430e9b571a2a15.jpg",
+    "sha256": "7f2f1b6a4c09f5092437fe960232360d1e2dcf7a198c8580f3c5478c7b2d9386",
+    "archive_path": "assets/cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babc1c86a4d4e7ea19e20_cadence-source-p-women-6.jpg"
+  },
+  {
+    "url": "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=6a7b6cd0ebeea1b3e30d3247",
+    "status": 200,
+    "final_url": "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=6a7b6cd0ebeea1b3e30d3247",
+    "mime": "application/javascript",
+    "bytes": 89476,
+    "file": "raw/2a99b9cbfab42cc7ccec.js",
+    "sha256": "f7f6a5894f1d19ddad6fa392b2ece2c5e578cbf7da4ea805b6885eb6985b6e3d",
+    "archive_path": "assets/d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js"
+  },
+  {
+    "url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/js/webflow.751e0867.c4af84be1c21006a.js",
+    "status": 200,
+    "final_url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/js/webflow.751e0867.c4af84be1c21006a.js",
+    "mime": "text/javascript",
+    "bytes": 36285,
+    "file": "raw/5eae849dbefb65423aa1.js",
+    "sha256": "0010984e2995985b26ab0322b0bf5963b2b34d19e49b3cbd87bf36e90cd6428d",
+    "archive_path": "assets/cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/js/webflow.751e0867.c4af84be1c21006a.js"
+  },
+  {
+    "url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babc64c1a3865c47b2be1_cadence-source-web-sdk.svg",
+    "status": 200,
+    "final_url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babc64c1a3865c47b2be1_cadence-source-web-sdk.svg",
+    "mime": "image/svg+xml",
+    "bytes": 311,
+    "file": "raw/dd1ce8a7fb0241b10637.svg",
+    "sha256": "946edf7b760e11162e06d08a92fccd2e6e1a2b7dfab505c2a338c027be05e9a9",
+    "archive_path": "assets/cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babc64c1a3865c47b2be1_cadence-source-web-sdk.svg"
+  },
+  {
+    "url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babbb66c2836329ab3120_cadence-source-ios.svg",
+    "status": 200,
+    "final_url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babbb66c2836329ab3120_cadence-source-ios.svg",
+    "mime": "image/svg+xml",
+    "bytes": 634,
+    "file": "raw/37e2678bd02d32fca402.svg",
+    "sha256": "c2876f8917126b0e0bcfae4d6a94f92b37fbe904c931873c77a535d98ecfdd70",
+    "archive_path": "assets/cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babbb66c2836329ab3120_cadence-source-ios.svg"
+  },
+  {
+    "url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babb5cd5dddd6aeb6e7ff_cadence-source-android.svg",
+    "status": 200,
+    "final_url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babb5cd5dddd6aeb6e7ff_cadence-source-android.svg",
+    "mime": "image/svg+xml",
+    "bytes": 1066,
+    "file": "raw/5651df39d536ce133253.svg",
+    "sha256": "7ef2361c254248188888bc595eaca961346ab70628c178d9868b1eee83d79f4f",
+    "archive_path": "assets/cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babb5cd5dddd6aeb6e7ff_cadence-source-android.svg"
+  },
+  {
+    "url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babc5061521022cd35a62_cadence-source-stripe.svg",
+    "status": 200,
+    "final_url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babc5061521022cd35a62_cadence-source-stripe.svg",
+    "mime": "image/svg+xml",
+    "bytes": 571,
+    "file": "raw/e749bb36a7bad54f2b7a.svg",
+    "sha256": "860c55e886813faa2dcc77f8a2629e804fffa33a3221f06ccae88900edb1f80d",
+    "archive_path": "assets/cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babc5061521022cd35a62_cadence-source-stripe.svg"
+  },
+  {
+    "url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babc419c64c062ab8e59f_cadence-source-snowflake.svg",
+    "status": 200,
+    "final_url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babc419c64c062ab8e59f_cadence-source-snowflake.svg",
+    "mime": "image/svg+xml",
+    "bytes": 2439,
+    "file": "raw/b6b3544d3ed67f2e7362.svg",
+    "sha256": "2f2fee49506b8ef33172cdd1d28ef6a2c2913c96ccc445b11c3c41db1ba1083b",
+    "archive_path": "assets/cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babc419c64c062ab8e59f_cadence-source-snowflake.svg"
+  },
+  {
+    "url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babb8c7d13647c24f849e_cadence-source-bigquery.svg",
+    "status": 200,
+    "final_url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babb8c7d13647c24f849e_cadence-source-bigquery.svg",
+    "mime": "image/svg+xml",
+    "bytes": 676,
+    "file": "raw/9b4ca3aded8aeae44378.svg",
+    "sha256": "f0f49b1217745117713fdf9c8929c573622a841838327b60147455fbe3bd6f37",
+    "archive_path": "assets/cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babb8c7d13647c24f849e_cadence-source-bigquery.svg"
+  },
+  {
+    "url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babc3f4be86b93d75585c_cadence-source-slack.svg",
+    "status": 200,
+    "final_url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babc3f4be86b93d75585c_cadence-source-slack.svg",
+    "mime": "image/svg+xml",
+    "bytes": 1107,
+    "file": "raw/f6fd8bf65aec154c1dcb.svg",
+    "sha256": "411b7aaedb896fb2bbeca5687d0853d331bfd2a803a18d930662b04b3b02cf5f",
+    "archive_path": "assets/cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babc3f4be86b93d75585c_cadence-source-slack.svg"
+  },
+  {
+    "url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babc217548f2257461bf1_cadence-source-postgres.svg",
+    "status": 200,
+    "final_url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babc217548f2257461bf1_cadence-source-postgres.svg",
+    "mime": "image/svg+xml",
+    "bytes": 5184,
+    "file": "raw/36dac04b56219c35d590.svg",
+    "sha256": "d99c1f682560f12013ff7a2e971317f6443992945023637d13c01ebf3d2dec40",
+    "archive_path": "assets/cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babc217548f2257461bf1_cadence-source-postgres.svg"
+  },
+  {
+    "url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babba5626e2171515ac1a_cadence-source-hubspot.svg",
+    "status": 200,
+    "final_url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babba5626e2171515ac1a_cadence-source-hubspot.svg",
+    "mime": "image/svg+xml",
+    "bytes": 645,
+    "file": "raw/20e03e54cfd9f5893a0c.svg",
+    "sha256": "17466c124f208c7f2593230717d9b2750c0cba1945644bee3096247737c472c8",
+    "archive_path": "assets/cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babba5626e2171515ac1a_cadence-source-hubspot.svg"
+  },
+  {
+    "url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babb706d902f3cea39bfc_cadence-source-aws.svg",
+    "status": 200,
+    "final_url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babb706d902f3cea39bfc_cadence-source-aws.svg",
+    "mime": "image/svg+xml",
+    "bytes": 3135,
+    "file": "raw/f4e5aee31ea75e5cc334.svg",
+    "sha256": "541884c4971b420780506189d94104260aa3d6d20a7ec9d8ce8acb70dbeff7e8",
+    "archive_path": "assets/cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babb706d902f3cea39bfc_cadence-source-aws.svg"
+  },
+  {
+    "url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babb948fcfac700895326_cadence-source-cloudflare.svg",
+    "status": 200,
+    "final_url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babb948fcfac700895326_cadence-source-cloudflare.svg",
+    "mime": "image/svg+xml",
+    "bytes": 1157,
+    "file": "raw/432f396fce521e7195a6.svg",
+    "sha256": "76f4c76391dbaa95ad659de5c616fa8c99e577f71846daa9954f2bd91455775a",
+    "archive_path": "assets/cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/6a7babb948fcfac700895326_cadence-source-cloudflare.svg"
+  },
+  {
+    "url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/css/cadence-55bab1.webflow.shared.a97d2c762.css.map",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js.map?site=6a7b6cd0ebeea1b3e30d3247",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://cdn.prod.website-files.com/6a7b6cd0ebeea1b3e30d3247/js/webflow.751e0867.c4af84be1c21006a.js.map",
+    "error": "HTTP Error 403: Forbidden"
+  }
+]

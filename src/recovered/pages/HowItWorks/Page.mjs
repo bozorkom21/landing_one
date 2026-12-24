@@ -1,0 +1,10 @@
+import C3 from "../../components/layout/HeaderSection-38012860e310.mjs";
+import C4 from "../../components/how-it-works/FourStepsNoneOfThemTakeSection-3ff718621e2f.mjs";
+import C5 from "../../components/how-it-works/PsecLeadSection-91d23ad61a43.mjs";
+import C6 from "../../components/how-it-works/PsecTintSection-bec7f2d15172.mjs";
+import C7 from "../../components/how-it-works/WhatTheFirstMonthUsuallyLooksSection-df733efb9290.mjs";
+import C8 from "../../components/how-it-works/PsecTintSection-424e4e42f50a.mjs";
+import C9 from "../../components/how-it-works/QuestionsPeopleAskOnTheFirstSection-7f9e83809711.mjs";
+import C10 from "../../components/how-it-works/PsecTightSection-fcf48c4bca7e.mjs";
+import C11 from "../../components/about/StartSection-fbf51a6e839d.mjs";
+export const components = {"<!--RECOVERY_SLOT_3-->": C3,"<!--RECOVERY_SLOT_4-->": C4,"<!--RECOVERY_SLOT_5-->": C5,"<!--RECOVERY_SLOT_6-->": C6,"<!--RECOVERY_SLOT_7-->": C7,"<!--RECOVERY_SLOT_8-->": C8,"<!--RECOVERY_SLOT_9-->": C9,"<!--RECOVERY_SLOT_10-->": C10,"<!--RECOVERY_SLOT_11-->": C11};

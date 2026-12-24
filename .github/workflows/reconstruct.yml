@@ -1,0 +1,57 @@
+name: Reconstruct recovered source and build
+on:
+  push:
+    branches: ['recovery/source-reconstruction']
+    paths: ['.github/workflows/reconstruct.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  reconstruct:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install reconstruction dependencies
+        run: |
+          npm install --save-dev 'parse5@^7.3.0' --no-audit --no-fund
+          npm pkg set 'scripts.dev:prototype=vite' 'scripts.build:prototype=vite build' 'scripts.recover=node scripts/reconstruct.mjs' 'scripts.render=node scripts/render-recovered.mjs' 'scripts.dev=npm run render && vite --config vite.recovered.config.mjs' 'scripts.build=npm run render && vite build --config vite.recovered.config.mjs' 'scripts.preview=vite preview --config vite.recovered.config.mjs'
+          printf '\nsite/\n' >> .gitignore
+      - run: npm run recover
+      - run: npm run build
+      - name: Verify built route coverage
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          const m=JSON.parse(fs.readFileSync('src/recovered/manifest.json','utf8'));
+          for(const p of m.pages){
+            const f=p.route==='/'?'dist/index.html':'dist/'+p.route.slice(1)+'/index.html';
+            const h=fs.readFileSync(f,'utf8');
+            if(!h.includes('Cadence — behaviour for every page'))throw Error('Behavior missing: '+p.route);
+            console.log('Built route:',p.route,h.length);
+          }
+          console.log('Routes:',m.pages.length,'components:',m.uniqueComponents.length,'styles:',m.styles.length,'behavior parts:',m.behaviorGroups.flat().length);
+          JS
+      - name: Record recovery evidence
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          const m=JSON.parse(fs.readFileSync('src/recovered/manifest.json','utf8'));
+          const lines=['# Verified production recovery','', 'Recovered from archived public Webflow HTML, not a React/Vite source map.', '', '## Verified', '- Routes: '+m.pages.length, '- Deduplicated React fragment components: '+m.uniqueComponents.length, '- Exact CSS blocks: '+m.styles.length, '- Shared JS fragments: '+m.behaviorGroups.flat().length, '- Exact source reassembly: byte equality on all routes before asset localization.', '- Production Vite build: passed.', '', '## Architecture', 'React server rendering assembles original markup; Vite emits static pages. Existing ES5 DOM behavior is retained, not rewritten as hooks. JS fragments are concatenated in their original order and lexical scope. Vendor scripts are archived unchanged. The old speculative SPA remains available via dev:prototype and build:prototype.', '', '## Limits', 'Three map candidates returned 403. Original custom JS explicitly says forms are demo only, no backend. No original Webflow project or original React source exists in the captured evidence. Google Fonts and uncaptured favicon resources may remain remote. Browser visual/motion parity has not been measured. Do not treat this as a client-side React migration.', '', '## Routes', ...m.pages.map(p=>'- '+p.route), '', '## Component map', ...m.uniqueComponents.map(c=>'- '+c.name+': '+c.markup)];
+          fs.writeFileSync('recovery/verified-report.md',lines.join('\n')+'\n');
+          JS
+      - name: Commit verified reconstructed source
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/recovered package.json package-lock.json .gitignore recovery/verified-report.md
+          git diff --cached --quiet || git commit -m "Recover 15 original pages, exact styles and shared behavior as React/Vite source"
+          git push origin HEAD:recovery/source-reconstruction
+      - uses: actions/upload-artifact@v4
+        with:
+          name: recovered-vite-site
+          path: dist/
+          retention-days: 14

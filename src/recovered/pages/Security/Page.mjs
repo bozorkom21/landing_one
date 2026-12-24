@@ -1,0 +1,10 @@
+import C3 from "../../components/layout/HeaderSection-22a5b5eb3b6c.mjs";
+import C4 from "../../components/security/BoringInTheGoodWaySection-994b7896fe84.mjs";
+import C5 from "../../components/security/PsecLeadSection-f81ea81681f3.mjs";
+import C6 from "../../components/security/HowWeHandleYourDataSection-825961baab01.mjs";
+import C7 from "../../components/security/SubProcessorsSection-fdd053c8ce94.mjs";
+import C8 from "../../components/security/PsecSection-a61214f86004.mjs";
+import C9 from "../../components/security/CommonQuestionsFromSecurityReviewsSection-ae53f4902792.mjs";
+import C10 from "../../components/security/PsecTightSection-848918501228.mjs";
+import C11 from "../../components/about/StartSection-fbf51a6e839d.mjs";
+export const components = {"<!--RECOVERY_SLOT_3-->": C3,"<!--RECOVERY_SLOT_4-->": C4,"<!--RECOVERY_SLOT_5-->": C5,"<!--RECOVERY_SLOT_6-->": C6,"<!--RECOVERY_SLOT_7-->": C7,"<!--RECOVERY_SLOT_8-->": C8,"<!--RECOVERY_SLOT_9-->": C9,"<!--RECOVERY_SLOT_10-->": C10,"<!--RECOVERY_SLOT_11-->": C11};

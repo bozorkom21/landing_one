@@ -1,0 +1,51 @@
+<section class="psec tint">
+  <div class="wrap">
+    <header class="psec-head" data-reveal>
+      <h2>Incident history</h2>
+      <p class="sub">Every incident gets a written post-mortem within five working days, whether or not anyone asked for one.</p>
+    </header>
+    <div class="incidents" data-reveal>
+
+      <article class="inc">
+        <div class="inc-date">26 July 2026<br>14:02&ndash;15:37 UTC</div>
+        <div>
+          <b>Warehouse sync delayed for BigQuery projects</b>
+          <p>A credentials rotation on our side invalidated service-account tokens for BigQuery connections created before March. Syncs queued rather than failed, and all data landed once tokens were reissued. No events were lost and no other source was affected.</p>
+          <span class="tag resolved">Resolved</span>
+        </div>
+      </article>
+
+      <article class="inc">
+        <div class="inc-date">30 June 2026<br>08:14&ndash;08:52 UTC</div>
+        <div>
+          <b>Elevated query latency in EU region</b>
+          <p>A rebalance after adding two storage nodes caused p95 query times to reach 9 seconds for about forty minutes. Ingest and alerting were unaffected. We now cap rebalance throughput and run it outside the 07:00&ndash;19:00 window.</p>
+          <span class="tag resolved">Resolved</span>
+        </div>
+      </article>
+
+      <article class="inc">
+        <div class="inc-date">19 June 2026<br>21:40&ndash;22:05 UTC</div>
+        <div>
+          <b>Slack alerts not delivered</b>
+          <p>An expired Slack app token stopped alert delivery for 25 minutes. Alerts were queued and delivered in full afterwards, with their original timestamps. Token expiry now pages us seven days ahead.</p>
+          <span class="tag resolved">Resolved</span>
+        </div>
+      </article>
+
+      <article class="inc">
+        <div class="inc-date">2 June 2026<br>11:20&ndash;11:26 UTC</div>
+        <div>
+          <b>Brief 503s on the public API</b>
+          <p>A bad deploy reached 12% of API pods before automatic canary analysis rolled it back. Ingest clients retried transparently; read endpoints returned <code>503</code> for six minutes.</p>
+          <span class="tag resolved">Resolved</span>
+        </div>
+      </article>
+
+    </div>
+    <div class="note" data-reveal style="margin-top:24px">
+      <svg class="ic"><use href="#i-bell"/></svg>
+      <div>Subscribe to updates by email, RSS or webhook from the <b>status.cadence.dev</b> subscribe menu, or connect it to your own Slack workspace in two clicks.</div>
+    </div>
+  </div>
+</section>

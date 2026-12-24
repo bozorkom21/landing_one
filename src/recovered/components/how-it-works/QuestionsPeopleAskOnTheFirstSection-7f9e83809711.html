@@ -1,0 +1,15 @@
+<section class="psec">
+  <div class="wrap">
+    <header class="psec-head" data-reveal>
+      <h2>Questions people ask on the first call</h2>
+    </header>
+    <div class="faq" data-reveal>
+      <details open><summary>Do we need a data engineer to set this up?</summary><p>No. The install is a script tag or a package, and the schema step is a review screen, not a modelling project. Teams with a warehouse usually connect it in the first week as well, but nothing depends on that.</p></details>
+      <details><summary>What happens to the data we already have?</summary><p>If it lives in a warehouse, Cadence backfills up to 24 months on request so your retention curves start with real history. If it lives in another analytics tool, we import from Amplitude, Mixpanel and Heap exports directly.</p></details>
+      <details><summary>Can we keep using our own SQL?</summary><p>Yes. Every chart exposes the query it ran, you can edit it, and you can query the underlying tables through the read-only Postgres-compatible endpoint on Business and above.</p></details>
+      <details><summary>How do you handle sensitive properties?</summary><p>Anything you mark sensitive is hashed or dropped at the edge, before it is written to storage. Session replay masks all input values by default — you opt specific fields in, not out.</p></details>
+      <details><summary>What does migration off Cadence look like?</summary><p>One button produces a full export of raw events in Parquet plus your metric definitions as JSON. We don't hold the export hostage behind a support ticket, and it works on every plan including Free.</p></details>
+      <details><summary>Is there a limit on seats?</summary><p>Only on Free, which is capped at three. Every paid plan is unlimited — you're billed on events, so inviting the whole company costs nothing and is usually the point.</p></details>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,2 @@
+import { activationPaths } from '../../data/dashboard';
+export default function ActivationTable(){return <section className="panel"><h3>Top activation paths</h3><div className="table-scroll"><table><thead><tr>{['Path','Users','Median','30d','Share'].map(x=><th key={x}>{x}</th>)}</tr></thead><tbody>{activationPaths.map(row=><tr key={row[0]}>{row.map((value,i)=><td key={i}>{value}</td>)}</tr>)}</tbody></table></div></section>}

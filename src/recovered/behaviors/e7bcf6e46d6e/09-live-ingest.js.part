@@ -1,0 +1,143 @@
+/* ============================================================
+     9 · live ingest lanes (landing page canvas)
+     four source lanes, each a mirrored density bar chart around its
+     own centre line — one row per row in the .lanes legend
+     ============================================================ */
+  var streamBoot = null;
+
+  (function stream() {
+    var canvas = document.getElementById('streamCanvas');
+    if (!canvas) return;
+    var ctx = canvas.getContext('2d');
+    var w = 0, h = 0, progress = reduced ? 1 : 0, tries = 0;
+
+    var LANES = [
+      { rgb: [255, 143, 176] },  /* web sdk   */
+      { rgb: [167, 140, 247] },  /* mobile    */
+      { rgb: [255, 179, 122] },  /* billing   */
+      { rgb: [124, 192, 255] }   /* warehouse */
+    ];
+
+    /* deterministic jitter — the same silhouette on every load */
+    function noise(i, lane) {
+      var x = Math.sin(i * 12.9898 + lane * 78.233) * 43758.5453;
+      return x - Math.floor(x);
+    }
+
+    /* each source has its own rhythm over the working day */
+    function amplitude(lane, t, i) {
+      var n = noise(i, lane);
+      var v;
+      if (lane === 0) {
+        /* web: one broad daytime plateau */
+        v = 0.34 + 0.52 * Math.exp(-Math.pow((t - 0.54) / 0.32, 2));
+      } else if (lane === 1) {
+        /* mobile: commute peaks morning and evening */
+        v = 0.22 + 0.46 * Math.exp(-Math.pow((t - 0.22) / 0.11, 2))
+                 + 0.52 * Math.exp(-Math.pow((t - 0.82) / 0.13, 2));
+      } else if (lane === 2) {
+        /* billing: sparse, spiky */
+        v = 0.14 + (n > 0.82 ? 0.72 * n : 0.10 * n);
+      } else {
+        /* warehouse: periodic batch loads */
+        v = 0.12 + (i % 9 === 0 ? 0.74 : i % 9 === 1 ? 0.34 : 0.08);
+      }
+      return clamp(v * (0.78 + 0.32 * n), 0.06, 1);
+    }
+
+    /* rect of the parent, not the canvas' own offset pair — the canvas
+       is absolutely placed and Safari reports 0 for offsetWidth here */
+    function size() {
+      var dpr = Math.min(2, window.devicePixelRatio || 1);
+      var box = canvas.parentElement.getBoundingClientRect();
+      w = Math.round(box.width);
+      h = Math.round(box.height);
+      if (!w || !h) return false;
+      canvas.width = Math.round(w * dpr);
+      canvas.height = Math.round(h * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      return true;
+    }
+
+    function roundBar(x, y, bw, bh, r) {
+      r = Math.min(r, bh / 2);
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.arcTo(x + bw, y, x + bw, y + bh, r);
+      ctx.arcTo(x + bw, y + bh, x, y + bh, r);
+      ctx.arcTo(x, y + bh, x, y, r);
+      ctx.arcTo(x, y, x + bw, y, r);
+      ctx.closePath();
+      ctx.fill();
+    }
+
+    function draw() {
+      if (!w || !h) return;
+      ctx.clearRect(0, 0, w, h);
+
+      var padX = 14;
+      var innerW = w - padX * 2;
+      var laneH = h / LANES.length;
+      var cols = Math.max(26, Math.round(innerW / 9));
+      var colW = innerW / cols;
+      var barW = Math.max(2.5, colW * 0.52);
+
+      for (var l = 0; l < LANES.length; l++) {
+        var cy = laneH * (l + 0.5);
+        var maxA = laneH * 0.40;
+        var c = LANES[l].rgb;
+
+        for (var i = 0; i < cols; i++) {
+          var t = i / (cols - 1);
+          var cp = clamp((progress - t * 0.42) / 0.58, 0, 1);
+          if (cp <= 0) continue;
+
+          var a = amplitude(l, t, i) * maxA * easeOut(cp);
+          var x = padX + i * colW + (colW - barW) / 2;
+          /* full-strength colour, like the rest of the dashboard;
+             only a slight lift toward the most recent minutes */
+          var alpha = 0.86 + 0.14 * t;
+
+          ctx.fillStyle = 'rgba(' + c[0] + ',' + c[1] + ',' + c[2] + ',' + alpha.toFixed(3) + ')';
+          roundBar(x, cy - a, barW, a * 2, barW / 2);
+        }
+      }
+    }
+
+    function animate() {
+      var t0 = null, dur = 1700;
+      requestAnimationFrame(function frame(t) {
+        if (t0 === null) t0 = t;
+        progress = clamp((t - t0) / dur, 0, 1);
+        draw();
+        if (progress < 1) requestAnimationFrame(frame);
+      });
+    }
+
+    function boot() {
+      /* the panel is laid out late; come back rather than leaving an
+         empty canvas behind */
+      if (!size()) {
+        if (tries++ < 20) setTimeout(boot, 150);
+        return;
+      }
+      if (reduced || !('IntersectionObserver' in window)) { progress = 1; draw(); return; }
+      draw();
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (!e.isIntersecting) return;
+          io.disconnect();
+          animate();
+        });
+      }, { threshold: 0.25 });
+      io.observe(canvas);
+    }
+
+    window.addEventListener('resize', function () {
+      if (size()) draw();
+    });
+
+    streamBoot = boot;
+  })();
+
+  

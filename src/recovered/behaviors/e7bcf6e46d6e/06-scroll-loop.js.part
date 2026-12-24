@@ -1,0 +1,24 @@
+/* ============================================================
+     6 · one rAF-throttled scroll loop for all of the above
+     ============================================================ */
+  var ticking = false;
+
+  function onScroll() {
+    var y = window.pageYOffset || document.documentElement.scrollTop;
+    if (nav) nav.classList.toggle('is-stuck', y > 12);
+    if (heroStage && !reduced) {
+      heroStage.style.transform = 'translate3d(0,' + Math.min(y * 0.10, 130) + 'px,0)';
+    }
+    updateNav();
+    updateToc();
+    updateTour();
+    ticking = false;
+  }
+
+  window.addEventListener('scroll', function () {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(onScroll);
+  }, { passive: true });
+
+  

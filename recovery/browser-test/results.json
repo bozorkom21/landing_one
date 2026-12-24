@@ -1,0 +1,126 @@
+{
+  "routes": [
+    {
+      "route": "/about",
+      "h1": "We got tired ofanalytics theatre",
+      "status": 200
+    },
+    {
+      "route": "/api",
+      "h1": "One base URL,nine endpoints",
+      "status": 200
+    },
+    {
+      "route": "/blog",
+      "h1": "Notes frombuilding the thing",
+      "status": 200
+    },
+    {
+      "route": "/careers",
+      "h1": "Small team,unusually large scope",
+      "status": 200
+    },
+    {
+      "route": "/changelog",
+      "h1": "Everything we shipped,newest first",
+      "status": 200
+    },
+    {
+      "route": "/contact",
+      "h1": "Talk to a personwho uses the product",
+      "status": 200
+    },
+    {
+      "route": "/docs",
+      "h1": "Up and runningbefore your coffee",
+      "status": 200
+    },
+    {
+      "route": "/features",
+      "h1": "Everything Cadence does,and nothing it doesn't",
+      "status": 200
+    },
+    {
+      "route": "/how-it-works",
+      "h1": "Four steps.None of them take a quarter",
+      "status": 200
+    },
+    {
+      "route": "/",
+      "h1": "\n      Every product signal,\n      one calm dashboard\n    ",
+      "status": 200
+    },
+    {
+      "route": "/pricing",
+      "h1": "Priced on events,never on seats",
+      "status": 200
+    },
+    {
+      "route": "/privacy",
+      "h1": "Privacy policy",
+      "status": 200
+    },
+    {
+      "route": "/security",
+      "h1": "Boring, inthe good way",
+      "status": 200
+    },
+    {
+      "route": "/status",
+      "h1": "All systemsoperational",
+      "status": 200
+    },
+    {
+      "route": "/terms",
+      "h1": "Terms of service",
+      "status": 200
+    }
+  ],
+  "interactions": [
+    "Pricing calculator and billing switch",
+    "Changelog category filter",
+    "API code tabs",
+    "Status 90-day uptime",
+    "Demo form response (local only, no request sent)"
+  ],
+  "visual": [
+    {
+      "route": "/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "differentPixels": 0,
+      "percent": 0
+    },
+    {
+      "route": "/pricing",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "differentPixels": 0,
+      "percent": 0
+    },
+    {
+      "route": "/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "differentPixels": 0,
+      "percent": 0
+    },
+    {
+      "route": "/pricing",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "differentPixels": 0,
+      "percent": 0
+    }
+  ],
+  "errors": [],
+  "passed": true
+}
