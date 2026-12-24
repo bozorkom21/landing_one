@@ -14,7 +14,7 @@ Recovered from archived public Webflow HTML, not a React/Vite source map.
 React server rendering assembles original markup; Vite emits static pages. Existing ES5 DOM behavior is retained, not rewritten as hooks. JS fragments are concatenated in their original order and lexical scope. Vendor scripts are archived unchanged. The old speculative SPA remains available via dev:prototype and build:prototype.
 
 ## Limits
-Three map candidates returned 403. Original custom JS explicitly says forms are demo only, no backend. No original Webflow project or original React source exists in the captured evidence. Google Fonts and uncaptured favicon resources may remain remote. Browser visual/motion parity has not been measured. Do not treat this as a client-side React migration.
+Three map candidates returned 403. Original custom JS explicitly says forms are demo only, no backend. No original Webflow project or original React source exists in the captured evidence. Google Fonts and uncaptured favicon resources may remain remote. Chromium verified all 15 routes and five interaction scenarios, with no page errors. Four viewport screenshots (home and pricing, 1440×900 and 390×844) had zero differing pixels under the configured pixelmatch threshold, with reduced motion. Full-page visual parity, animation timelines and frame rates have not been measured. Do not treat this as a client-side React migration.
 
 ## Routes
 - /about
@@ -116,3 +116,6 @@ Three map candidates returned 403. Original custom JS explicitly says forms are 
 - TermsOfServiceSection: src/recovered/components/terms/TermsOfServiceSection-d95ddd1d9787.html
 - 1TheAgreementSection: src/recovered/components/terms/1TheAgreementSection-41fa95ddee95.html
 - PsecTightSection: src/recovered/components/terms/PsecTightSection-bf5c46a3aa16.html
+
+## Browser verification
+See `recovery/browser-test/results.json` and [GitHub Actions run](https://github.com/bozorkom21/landing_one/actions/runs/51661858378).
