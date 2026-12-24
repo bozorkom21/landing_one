@@ -1,0 +1,38 @@
+name: Browser recovery verification
+on:
+  push:
+    branches: ['recovery/source-reconstruction']
+    paths: ['.github/workflows/browser-test.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --no-audit --no-fund
+      - run: npm install --no-save --package-lock=false playwright pngjs pixelmatch --no-audit --no-fund
+      - run: npx playwright install chromium --with-deps
+      - run: npm run build
+      - run: node scripts/test-recovered.mjs
+      - name: Preserve browser test results
+        if: always()
+        run: |
+          if [ -f recovery/browser-test/results.json ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add recovery/browser-test/results.json
+            git diff --cached --quiet || git commit -m "Record Chromium recovery validation and screenshot comparisons"
+            git push origin HEAD:recovery/source-reconstruction
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: browser-recovery-results
+          path: recovery/browser-test/
+          retention-days: 14
