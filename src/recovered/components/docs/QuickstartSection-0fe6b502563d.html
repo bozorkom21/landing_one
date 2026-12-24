@@ -1,0 +1,184 @@
+<section class="psec lead">
+  <div class="wrap">
+    <div class="doc">
+
+      <div class="toc-col">
+      <nav class="toc" aria-label="On this page">
+        <h4>Getting started</h4>
+        <a href="#quickstart" class="on">Quickstart</a>
+        <a href="#install">Install the SDK</a>
+        <a href="#identify">Identify users</a>
+        <a href="#events">Track events</a>
+        <h4>Guides</h4>
+        <a href="#naming">Naming conventions</a>
+        <a href="#warehouse">Warehouse import</a>
+        <a href="#privacy">Sensitive data</a>
+        <h4>Reference</h4>
+        <a href="/api">API reference</a>
+        <a href="/changelog">Changelog</a>
+        <a href="/status">Status</a>
+      </nav>
+      </div>
+
+      <article class="art" data-reveal>
+
+        <h2 id="quickstart">Quickstart</h2>
+        <p>Three steps, about five minutes. You need a project key, which lives in <b>Settings &rarr; Sources</b> in your workspace. Public keys start with <code>pk_</code> and are safe to ship in client code; server keys start with <code>sk_</code> and are not.</p>
+        <ul>
+          <li>Add the snippet to your layout &mdash; auto-capture starts immediately</li>
+          <li>Call <code>identify()</code> once you know who the user is</li>
+          <li>Track the two or three events that define activation for your product</li>
+        </ul>
+        <div class="note">
+          <svg class="ic"><use href="#i-bolt"/></svg>
+          <div>You do not need to instrument anything to see your first chart. Auto-capture records page views, clicks on interactive elements and session boundaries out of the box &mdash; <b>custom events are for the things auto-capture can't know</b>, like a plan upgrade.</div>
+        </div>
+
+        <h2 id="install">Install the SDK</h2>
+        <p>Pick whichever fits your stack. All four clients share the same queueing behaviour: events are batched every two seconds, persisted across reloads, and retried with backoff for up to 48 hours.</p>
+
+        <div class="code">
+          <div class="code-top">
+            <button type="button" data-tab="html" class="on">HTML</button>
+            <button type="button" data-tab="npm">npm</button>
+            <button type="button" data-tab="react">React</button>
+            <button type="button" data-tab="swift">Swift</button>
+          </div>
+<pre data-pane="html"><span class="tk-c">&lt;!-- add to your &lt;head&gt;, above other scripts --&gt;</span>
+<span class="tk-p">&lt;script</span>
+  <span class="tk-a">src</span>=<span class="tk-s">"https://cdn.cadence.dev/v2/c.js"</span>
+  <span class="tk-a">data-key</span>=<span class="tk-s">"pk_live_8f2c41d9e7"</span>
+  <span class="tk-a">data-region</span>=<span class="tk-s">"eu"</span>
+  <span class="tk-a">async</span><span class="tk-p">&gt;&lt;/script&gt;</span></pre>
+<pre data-pane="npm" hidden><span class="tk-c"># install</span>
+npm i @cadence/browser
+
+<span class="tk-c">// then, once, at app start</span>
+<span class="tk-k">import</span> { cadence } <span class="tk-k">from</span> <span class="tk-s">'@cadence/browser'</span>
+
+cadence.<span class="tk-p">init</span>({
+  key: <span class="tk-s">'pk_live_8f2c41d9e7'</span>,
+  region: <span class="tk-s">'eu'</span>,
+  autoCapture: <span class="tk-k">true</span>,
+  flushInterval: <span class="tk-n">2000</span>
+})</pre>
+<pre data-pane="react" hidden><span class="tk-k">import</span> { CadenceProvider, useCadence } <span class="tk-k">from</span> <span class="tk-s">'@cadence/react'</span>
+
+<span class="tk-k">export default function</span> <span class="tk-p">App</span>({ children }) {
+  <span class="tk-k">return</span> (
+    <span class="tk-p">&lt;</span><span class="tk-a">CadenceProvider</span> <span class="tk-a">apiKey</span>={process.env.<span class="tk-a">CADENCE_KEY</span>} <span class="tk-a">region</span>=<span class="tk-s">"eu"</span><span class="tk-p">&gt;</span>
+      {children}
+    <span class="tk-p">&lt;/</span><span class="tk-a">CadenceProvider</span><span class="tk-p">&gt;</span>
+  )
+}
+
+<span class="tk-c">// anywhere below it</span>
+<span class="tk-k">const</span> { track } = <span class="tk-p">useCadence</span>()
+<span class="tk-p">track</span>(<span class="tk-s">'board_created'</span>, { template: <span class="tk-s">'weekly-review'</span> })</pre>
+<pre data-pane="swift" hidden><span class="tk-k">import</span> Cadence
+
+<span class="tk-c">// in application(_:didFinishLaunchingWithOptions:)</span>
+Cadence.<span class="tk-p">start</span>(
+  key: <span class="tk-s">"pk_live_8f2c41d9e7"</span>,
+  region: .eu,
+  autoCapture: <span class="tk-k">true</span>
+)
+
+Cadence.<span class="tk-p">track</span>(<span class="tk-s">"board_created"</span>, [
+  <span class="tk-s">"template"</span>: <span class="tk-s">"weekly-review"</span>,
+  <span class="tk-s">"seats"</span>: <span class="tk-n">4</span>
+])</pre>
+        </div>
+
+        <h2 id="identify">Identify users</h2>
+        <p>Until you call <code>identify()</code>, Cadence tracks an anonymous ID stored in a first-party cookie. When you identify, every event that anonymous ID ever sent is stitched onto the real user &mdash; retroactively, including the sessions before signup.</p>
+
+        <div class="code">
+          <div class="code-top">
+            <button type="button" data-tab="js" class="on">JavaScript</button>
+            <button type="button" data-tab="curl">cURL</button>
+          </div>
+<pre data-pane="js">cadence.<span class="tk-p">identify</span>(<span class="tk-s">'u_1842'</span>, {
+  email: <span class="tk-s">'nora@northwind.co'</span>,   <span class="tk-c">// hashed at the edge</span>
+  plan: <span class="tk-s">'team'</span>,
+  company_id: <span class="tk-s">'org_204'</span>,
+  signed_up_at: <span class="tk-s">'2026-03-14'</span>
+})
+
+<span class="tk-c">// group calls attach the user to an account</span>
+cadence.<span class="tk-p">group</span>(<span class="tk-s">'org_204'</span>, { name: <span class="tk-s">'Northwind'</span>, seats: <span class="tk-n">180</span> })</pre>
+<pre data-pane="curl" hidden>curl https://api.cadence.dev/v1/identify \
+  -H <span class="tk-s">"Authorization: Bearer sk_live_…"</span> \
+  -H <span class="tk-s">"Content-Type: application/json"</span> \
+  -d <span class="tk-s">'{
+    "user_id": "u_1842",
+    "traits": { "plan": "team", "company_id": "org_204" }
+  }'</span></pre>
+        </div>
+
+        <h2 id="events">Track events</h2>
+        <p>An event is a name plus a flat object of properties. Keep names in the past tense and lower snake case; keep property values scalar. Nested objects are flattened one level and arrays are stored as JSON, which makes them awkward to break down by &mdash; so prefer a separate event.</p>
+
+        <div class="code">
+          <span class="lbl">good</span>
+<pre data-pane="good">cadence.<span class="tk-p">track</span>(<span class="tk-s">'checkout_completed'</span>, {
+  plan: <span class="tk-s">'business'</span>,
+  seats: <span class="tk-n">12</span>,
+  amount_cents: <span class="tk-n">18300</span>,
+  currency: <span class="tk-s">'GBP'</span>,
+  trial: <span class="tk-k">false</span>
+})</pre>
+        </div>
+        <div class="code">
+          <span class="lbl">avoid</span>
+<pre data-pane="bad">cadence.<span class="tk-p">track</span>(<span class="tk-s">'Checkout'</span>, {          <span class="tk-c">// tense and case drift</span>
+  data: { plan: { id: <span class="tk-n">3</span> } },      <span class="tk-c">// nested, hard to break down</span>
+  items: [<span class="tk-s">'a'</span>, <span class="tk-s">'b'</span>, <span class="tk-s">'c'</span>],         <span class="tk-c">// array, stored as JSON</span>
+  ts: Date.<span class="tk-p">now</span>()                   <span class="tk-c">// Cadence stamps this already</span>
+})</pre>
+        </div>
+
+        <h2 id="naming">Naming conventions</h2>
+        <p>This is the only part of setup that's genuinely worth arguing about, because renaming later is cheap in Cadence but expensive in everyone's head. The rules we suggest:</p>
+        <ul>
+          <li><b>object_verb, past tense</b> &mdash; <code>board_created</code>, not <code>create_board</code> or <code>Board Created</code></li>
+          <li><b>One event per meaning.</b> If you need an <code>if</code> to read the chart, split it into two events</li>
+          <li><b>Properties describe the event, traits describe the person.</b> Plan goes on the user; the plan they were on at purchase goes on the event</li>
+          <li><b>Never put a value in the name.</b> <code>plan_upgraded</code> with <code>plan: 'business'</code> beats <code>upgraded_to_business</code></li>
+        </ul>
+        <p>Cadence flags near-duplicates automatically and offers to merge them. Merges apply to historical data too, so cleaning up in month three doesn't cost you month one.</p>
+
+        <h2 id="warehouse">Warehouse import</h2>
+        <p>Connect Snowflake, BigQuery or Redshift read-only and Cadence will pull modelled tables on a schedule. This is how you get retention curves that start before your install date.</p>
+        <div class="tablewrap">
+          <table class="ptable">
+            <thead><tr><th>Column</th><th>Type</th><th>Required</th><th>Notes</th></tr></thead>
+            <tbody>
+              <tr><th><code>event_name</code></th><td>string</td><td>Yes</td><td>Mapped through the same naming rules as SDK events</td></tr>
+              <tr><th><code>user_id</code></th><td>string</td><td>Yes</td><td>Must match the ID you pass to <code>identify()</code></td></tr>
+              <tr><th><code>occurred_at</code></th><td>timestamp</td><td>Yes</td><td>UTC. Rows older than your retention window are skipped</td></tr>
+              <tr><th><code>properties</code></th><td>variant / json</td><td>No</td><td>Flattened one level on ingest</td></tr>
+              <tr><th><code>_row_hash</code></th><td>string</td><td>No</td><td>Supply it and re-syncs become idempotent</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="privacy">Sensitive data</h2>
+        <p>Mark a property sensitive and it is hashed or dropped at the edge &mdash; before it is written to storage, not after. Session replay masks every input value by default; you opt individual fields in.</p>
+        <div class="note">
+          <svg class="ic"><use href="#i-shield"/></svg>
+          <div>Cadence scans incoming properties for things that look like emails, card numbers and access tokens, and <b>quarantines them automatically</b> even if you forgot to mark the field. You get one notification, not a daily digest of shame.</div>
+        </div>
+
+        <h2 id="next">Where to go next</h2>
+        <div class="nextcards">
+          <a class="nextcard" href="/api"><b><svg class="ic"><use href="#i-code"/></svg>API reference</b><p>Every endpoint, with request and response examples.</p></a>
+          <a class="nextcard" href="/how-it-works"><b><svg class="ic"><use href="#i-layers"/></svg>How it works</b><p>The four-step workflow, and what the first month looks like.</p></a>
+          <a class="nextcard" href="/security"><b><svg class="ic"><use href="#i-lock"/></svg>Security</b><p>Encryption, residency, sub-processors and disclosure policy.</p></a>
+          <a class="nextcard" href="/status"><b><svg class="ic"><use href="#i-server"/></svg>Status</b><p>Live uptime for ingest, query and the API.</p></a>
+        </div>
+
+      </article>
+    </div>
+  </div>
+</section>

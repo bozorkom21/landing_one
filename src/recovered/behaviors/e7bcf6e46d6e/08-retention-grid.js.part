@@ -1,0 +1,43 @@
+/* ============================================================
+     8 · retention cohort grid (landing page)
+     ============================================================ */
+  (function cohort() {
+    var host = document.getElementById('cohort');
+    if (!host) return;
+    var rows = [
+      ['Jun 30', [100, 58, 46, 41, 38, 36, 35]],
+      ['Jul 7',  [100, 61, 49, 44, 41, 39, null]],
+      ['Jul 14', [100, 64, 52, 47, 44, null, null]],
+      ['Jul 21', [100, 55, 41, 34, null, null, null]],
+      ['Jul 28', [100, 66, 54, null, null, null, null]],
+      ['Aug 4',  [100, 69, null, null, null, null, null]]
+    ];
+    var weak = [240, 236, 255], strong = [116, 92, 240];
+
+    rows.forEach(function (row, ri) {
+      var el = document.createElement('div');
+      el.className = 'crow';
+      var label = document.createElement('span');
+      label.textContent = row[0];
+      el.appendChild(label);
+
+      row[1].forEach(function (v, ci) {
+        var cell = document.createElement('i');
+        cell.className = 'cell' + (v === null ? ' empty' : '');
+        if (v !== null) {
+          var t = Math.pow(v / 100, 0.85);
+          cell.style.background = 'rgb(' +
+            Math.round(lerp(weak[0], strong[0], t)) + ',' +
+            Math.round(lerp(weak[1], strong[1], t)) + ',' +
+            Math.round(lerp(weak[2], strong[2], t)) + ')';
+          cell.style.color = v >= 45 ? '#fff' : '#6c6c76';
+          cell.textContent = v + '%';
+        }
+        cell.style.transitionDelay = (ri * 45 + ci * 30) + 'ms';
+        el.appendChild(cell);
+      });
+      host.appendChild(el);
+    });
+  })();
+
+  

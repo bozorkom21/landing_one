@@ -1,0 +1,22 @@
+/* ============================================================
+   Cadence — behaviour for every page
+   One file for the whole site. Each block bails out immediately
+   on pages that don't contain its markup, so the landing page and
+   the fourteen inner pages share exactly one implementation.
+
+   ES5 on purpose — no arrow functions, no template literals — so
+   this runs untranspiled in older Safari as well as Chrome.
+   ============================================================ */
+(function () {
+  'use strict';
+
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var mqStack = window.matchMedia('(max-width: 900px)');
+
+  var clamp = function (v, a, b) { return v < a ? a : v > b ? b : v; };
+  var lerp = function (a, b, t) { return a + (b - a) * t; };
+  var easeOut = function (t) { return 1 - Math.pow(1 - t, 3); };
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
+
+  

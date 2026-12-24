@@ -1,0 +1,186 @@
+<section class="psec lead">
+  <div class="wrap">
+    <div class="doc">
+
+      <div class="toc-col">
+      <nav class="toc" aria-label="On this page">
+        <h4>Basics</h4>
+        <a href="#auth" class="on">Authentication</a>
+        <a href="#limits">Rate limits</a>
+        <a href="#errors">Errors</a>
+        <h4>Ingest</h4>
+        <a href="#ev">Send an event</a>
+        <a href="#batch">Send a batch</a>
+        <a href="#identify">Identify a user</a>
+        <h4>Read</h4>
+        <a href="#funnel">Read a funnel</a>
+        <a href="#cohorts">List cohorts</a>
+        <a href="#export">Export events</a>
+        <h4>More</h4>
+        <a href="/docs">Docs</a>
+        <a href="/changelog">Changelog</a>
+      </nav>
+      </div>
+
+      <article class="art" data-reveal>
+
+        <h2 id="auth">Authentication</h2>
+        <p>Every request carries a bearer token. Server keys (<code>sk_live_…</code>) can write events and read data; public keys (<code>pk_live_…</code>) can only write events and are safe in client code. Keys are scoped to one project and can be rotated without downtime &mdash; the old key keeps working for one hour.</p>
+        <div class="code">
+          <span class="lbl">request header</span>
+<pre>Authorization: Bearer sk_live_2f7a9c41d8e60b3f
+Content-Type: application/json
+Cadence-Version: 2026-05-12</pre>
+        </div>
+        <div class="note">
+          <svg class="ic"><use href="#i-key"/></svg>
+          <div>Pin <b>Cadence-Version</b> to the date you built against. Without it you get the latest version, and response shapes can change on a documented deprecation schedule.</div>
+        </div>
+
+        <h2 id="ev">Ingest</h2>
+
+        <section class="ep" id="ev-single">
+          <div class="ep-head"><span class="method post">POST</span><span class="path">/v1/events</span><span class="hint">pk or sk</span></div>
+          <p>Records a single event. Returns <code>202</code> as soon as the event is durably queued &mdash; typically visible in queries within one second.</p>
+          <h4>Body</h4>
+          <table class="params">
+            <tr><td><code>event</code><span class="ty">string</span></td><td class="de">Event name in <code>object_verb</code> form.<span class="req">required</span></td></tr>
+            <tr><td><code>user_id</code><span class="ty">string</span></td><td class="de">Your identifier for the user. One of <code>user_id</code> or <code>anonymous_id</code> is required.</td></tr>
+            <tr><td><code>anonymous_id</code><span class="ty">string</span></td><td class="de">Pre-signup identifier. Stitched onto the user on the next identify call.</td></tr>
+            <tr><td><code>properties</code><span class="ty">object</span></td><td class="de">Flat map of scalars. Nested objects are flattened one level.</td></tr>
+            <tr><td><code>occurred_at</code><span class="ty">ISO 8601</span></td><td class="de">Defaults to receipt time. Accepted up to 48 hours in the past.</td></tr>
+            <tr><td><code>idempotency_key</code><span class="ty">string</span></td><td class="de">Deduplicated for 48 hours. Safe to retry.</td></tr>
+          </table>
+          <div class="code">
+            <div class="code-top">
+              <button type="button" data-tab="req" class="on">Request</button>
+              <button type="button" data-tab="res">Response</button>
+            </div>
+<pre data-pane="req">curl https://api.cadence.dev/v1/events \
+  -H <span class="tk-s">"Authorization: Bearer sk_live_…"</span> \
+  -H <span class="tk-s">"Content-Type: application/json"</span> \
+  -d <span class="tk-s">'{
+    "event": "checkout_completed",
+    "user_id": "u_1842",
+    "properties": {
+      "plan": "business",
+      "seats": 12,
+      "amount_cents": 18300
+    },
+    "idempotency_key": "chk_9f31c0"
+  }'</span></pre>
+<pre data-pane="res" hidden><span class="tk-c">HTTP/1.1 202 Accepted</span>
+{
+  <span class="tk-a">"id"</span>: <span class="tk-s">"evt_01J8QK4RZ2M7XW"</span>,
+  <span class="tk-a">"status"</span>: <span class="tk-s">"queued"</span>,
+  <span class="tk-a">"received_at"</span>: <span class="tk-s">"2026-08-11T09:42:18.204Z"</span>
+}</pre>
+          </div>
+        </section>
+
+        <section class="ep" id="batch">
+          <div class="ep-head"><span class="method post">POST</span><span class="path">/v1/batch</span><span class="hint">pk or sk</span></div>
+          <p>Up to 1,000 events or identify calls in one request, 5 MB maximum. Partial success is possible &mdash; the response lists the index and reason for anything rejected, and everything else is still accepted.</p>
+          <div class="code">
+            <div class="code-top">
+              <button type="button" data-tab="req" class="on">Request</button>
+              <button type="button" data-tab="res">Response</button>
+            </div>
+<pre data-pane="req">curl https://api.cadence.dev/v1/batch \
+  -H <span class="tk-s">"Authorization: Bearer sk_live_…"</span> \
+  -d <span class="tk-s">'{
+    "events": [
+      { "event": "board_created", "user_id": "u_1842" },
+      { "event": "invite_sent",   "user_id": "u_1842" },
+      { "event": "board_shared",  "user_id": "u_2011" }
+    ]
+  }'</span></pre>
+<pre data-pane="res" hidden><span class="tk-c">HTTP/1.1 207 Multi-Status</span>
+{
+  <span class="tk-a">"accepted"</span>: <span class="tk-n">2</span>,
+  <span class="tk-a">"rejected"</span>: [
+    { <span class="tk-a">"index"</span>: <span class="tk-n">2</span>, <span class="tk-a">"reason"</span>: <span class="tk-s">"unknown_user"</span> }
+  ]
+}</pre>
+          </div>
+        </section>
+
+        <section class="ep" id="identify">
+          <div class="ep-head"><span class="method post">POST</span><span class="path">/v1/identify</span><span class="hint">pk or sk</span></div>
+          <p>Attaches traits to a user and stitches any anonymous history onto them. Traits are merged, not replaced &mdash; send only what changed. Pass <code>null</code> to unset a trait.</p>
+          <table class="params">
+            <tr><td><code>user_id</code><span class="ty">string</span></td><td class="de">Your identifier for the user.<span class="req">required</span></td></tr>
+            <tr><td><code>anonymous_id</code><span class="ty">string</span></td><td class="de">If present, all events under this ID are re-attributed retroactively.</td></tr>
+            <tr><td><code>traits</code><span class="ty">object</span></td><td class="de">Flat map. Values matching PII patterns are hashed at the edge.</td></tr>
+          </table>
+        </section>
+
+        <h2 id="read">Read</h2>
+
+        <section class="ep" id="funnel">
+          <div class="ep-head"><span class="method get">GET</span><span class="path">/v1/funnels/{id}</span><span class="hint">sk only</span></div>
+          <p>Runs a saved funnel and returns per-step counts. Results are computed live &mdash; there is no cache to invalidate &mdash; so expect 0.6&ndash;2.0s depending on volume.</p>
+          <table class="params">
+            <tr><td><code>from</code>, <code>to</code><span class="ty">ISO 8601 date</span></td><td class="de">Window. Defaults to the funnel's saved range.</td></tr>
+            <tr><td><code>breakdown</code><span class="ty">string</span></td><td class="de">Property or trait to split by, e.g. <code>plan</code>.</td></tr>
+            <tr><td><code>window_days</code><span class="ty">integer</span></td><td class="de">Conversion window, 1&ndash;90. Defaults to 30.</td></tr>
+          </table>
+          <div class="code">
+            <span class="lbl">200 OK</span>
+<pre>{
+  <span class="tk-a">"funnel_id"</span>: <span class="tk-s">"fnl_activation"</span>,
+  <span class="tk-a">"window_days"</span>: <span class="tk-n">30</span>,
+  <span class="tk-a">"steps"</span>: [
+    { <span class="tk-a">"name"</span>: <span class="tk-s">"visited_site"</span>,    <span class="tk-a">"users"</span>: <span class="tk-n">128400</span>, <span class="tk-a">"rate"</span>: <span class="tk-n">1.000</span> },
+    { <span class="tk-a">"name"</span>: <span class="tk-s">"account_created"</span>, <span class="tk-a">"users"</span>: <span class="tk-n">41220</span>,  <span class="tk-a">"rate"</span>: <span class="tk-n">0.321</span> },
+    { <span class="tk-a">"name"</span>: <span class="tk-s">"activated"</span>,       <span class="tk-a">"users"</span>: <span class="tk-n">18940</span>,  <span class="tk-a">"rate"</span>: <span class="tk-n">0.147</span> }
+  ],
+  <span class="tk-a">"computed_in_ms"</span>: <span class="tk-n">1140</span>
+}</pre>
+          </div>
+        </section>
+
+        <section class="ep" id="cohorts">
+          <div class="ep-head"><span class="method get">GET</span><span class="path">/v1/cohorts</span><span class="hint">sk only</span></div>
+          <p>Lists saved cohorts with their current size. Add <code>?include=members</code> to page through user IDs, 10,000 per page via the <code>cursor</code> parameter.</p>
+        </section>
+
+        <section class="ep" id="export">
+          <div class="ep-head"><span class="method post">POST</span><span class="path">/v1/exports</span><span class="hint">sk only</span></div>
+          <p>Queues a raw event export as Parquet or NDJSON and returns a job. Poll <code>/v1/exports/{id}</code> for a signed download URL, valid for 24 hours. Available on every plan, including Free.</p>
+        </section>
+
+        <h2 id="limits">Rate limits</h2>
+        <p>Limits are per project, measured over a sliding minute. Every response carries <code>X-RateLimit-Remaining</code> and <code>X-RateLimit-Reset</code>. On <code>429</code>, honour the <code>Retry-After</code> header &mdash; the SDKs do this for you.</p>
+        <div class="tablewrap">
+          <table class="ptable">
+            <thead><tr><th>Endpoint group</th><th>Free</th><th>Team</th><th>Business</th><th>Enterprise</th></tr></thead>
+            <tbody>
+              <tr><th>Ingest (events, batch, identify)</th><td>600 / min</td><td>6,000 / min</td><td>60,000 / min</td><td>Negotiated</td></tr>
+              <tr><th>Read (funnels, cohorts)</th><td>20 / min</td><td>120 / min</td><td>600 / min</td><td>Negotiated</td></tr>
+              <tr><th>Exports</th><td>2 / day</td><td>20 / day</td><td>200 / day</td><td>Unlimited</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="errors">Errors</h2>
+        <p>Errors are JSON with a stable machine-readable <code>code</code>. Never parse the <code>message</code> &mdash; it is written for humans and we reword it.</p>
+        <div class="tablewrap">
+          <table class="ptable">
+            <thead><tr><th>Status</th><th>Code</th><th>What to do</th></tr></thead>
+            <tbody>
+              <tr><th>400</th><td><code>invalid_event_name</code></td><td>Name is empty, over 128 chars, or not UTF-8</td></tr>
+              <tr><th>401</th><td><code>invalid_key</code></td><td>Key is wrong, revoked, or from another project</td></tr>
+              <tr><th>403</th><td><code>insufficient_scope</code></td><td>Read endpoint called with a <code>pk_</code> key</td></tr>
+              <tr><th>413</th><td><code>payload_too_large</code></td><td>Split the batch; the limit is 5 MB</td></tr>
+              <tr><th>422</th><td><code>property_quarantined</code></td><td>A value looked like PII and was dropped &mdash; the event was still recorded</td></tr>
+              <tr><th>429</th><td><code>rate_limited</code></td><td>Back off for <code>Retry-After</code> seconds</td></tr>
+              <tr><th>503</th><td><code>region_failover</code></td><td>Retry with backoff; ingest is queued, nothing is lost</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+      </article>
+    </div>
+  </div>
+</section>

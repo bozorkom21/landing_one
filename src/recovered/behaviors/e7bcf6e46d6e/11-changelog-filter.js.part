@@ -1,0 +1,21 @@
+/* ============================================================
+     11 · changelog filter
+     ============================================================ */
+  (function changelog() {
+    var bar = $('.chips');
+    var entries = $$('.entry');
+    if (!bar || !entries.length) return;
+
+    bar.addEventListener('click', function (e) {
+      var b = e.target.closest('.chip-f');
+      if (!b) return;
+      var want = b.getAttribute('data-filter');
+      $$('.chip-f', bar).forEach(function (x) { x.classList.toggle('on', x === b); });
+      entries.forEach(function (en) {
+        var tags = (en.getAttribute('data-tags') || '').split(' ');
+        en.classList.toggle('is-hidden', want !== 'all' && tags.indexOf(want) < 0);
+      });
+    });
+  })();
+
+  

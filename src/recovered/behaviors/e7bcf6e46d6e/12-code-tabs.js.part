@@ -1,0 +1,20 @@
+/* ============================================================
+     12 · code sample tabs
+     ============================================================ */
+  (function codeTabs() {
+    $$('.code').forEach(function (block) {
+      var top = $('.code-top', block);
+      if (!top) return;
+      top.addEventListener('click', function (e) {
+        var b = e.target.closest('button');
+        if (!b) return;
+        var key = b.getAttribute('data-tab');
+        $$('button', top).forEach(function (x) { x.classList.toggle('on', x === b); });
+        $$('pre', block).forEach(function (p) {
+          p.hidden = p.getAttribute('data-pane') !== key;
+        });
+      });
+    });
+  })();
+
+  

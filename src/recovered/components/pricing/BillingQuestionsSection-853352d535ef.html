@@ -1,0 +1,15 @@
+<section class="psec tint">
+  <div class="wrap">
+    <header class="psec-head" data-reveal>
+      <h2>Billing questions</h2>
+    </header>
+    <div class="faq" data-reveal>
+      <details open><summary>What exactly counts as an event?</summary><p>One tracked action: a page view, a custom event, an identify call, or a row pulled in from your warehouse. Internal traffic from IPs you exclude, bot sessions and failed requests are never counted. Session replay recordings do not count as events either.</p></details>
+      <details><summary>What happens if we go over the limit?</summary><p>Nothing breaks and nothing is dropped. We keep ingesting, show a banner in the workspace, and bill the overage at $9 per additional million at the end of the cycle. If you go over three months running we'll email you about moving to the plan that's actually cheaper.</p></details>
+      <details><summary>Can we change plans mid-cycle?</summary><p>Yes, in the billing settings, without talking to anyone. Upgrades are prorated to the day and take effect immediately; downgrades take effect at the end of the current period so you don't lose access you've already paid for.</p></details>
+      <details><summary>Do you offer discounts?</summary><p>Yearly billing is 20% off, which is the two-months-free version. Startups under two years old with less than $2M raised get 50% off Team for the first year, and registered non-profits and academic research groups get Business at no cost.</p></details>
+      <details><summary>What payment methods do you take?</summary><p>All major cards and SEPA direct debit through Stripe. Annual plans over $5,000 can be paid by invoice and bank transfer on NET 30 terms.</p></details>
+      <details><summary>What happens to our data if we cancel?</summary><p>The workspace goes read-only for 30 days, during which you can export everything — raw events as Parquet, metric definitions as JSON. After 30 days it is deleted from primary storage, and purged from backups within a further 35 days.</p></details>
+    </div>
+  </div>
+</section>

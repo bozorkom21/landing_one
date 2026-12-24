@@ -1,0 +1,15 @@
+<section class="psec tint">
+  <div class="wrap">
+    <header class="psec-head" data-reveal>
+      <h2>Common questions from security reviews</h2>
+    </header>
+    <div class="faq wide" data-reveal>
+      <details open><summary>Can we sign our own DPA and use standard contractual clauses?</summary><p>Yes on Business and Enterprise. Our standard DPA includes the 2021 SCCs and a UK addendum, and we'll review redlines. On Free and Team the standard DPA applies as written.</p></details>
+      <details><summary>Do you train models on customer data?</summary><p>No. The plain-English query feature translates your question into SQL using the schema of your workspace — event names and property names only. No event values, no user records, and nothing is used to train a shared model.</p></details>
+      <details><summary>How long do you keep backups?</summary><p>Encrypted snapshots for 35 days, in the same region as the primary data. Deleting a workspace removes it from primary storage immediately and from backups within 35 days.</p></details>
+      <details><summary>What is your RTO and RPO?</summary><p>RTO four hours, RPO fifteen minutes, verified in a quarterly restore drill. The drill result is included in the annual SOC 2 report.</p></details>
+      <details><summary>Can we self-host?</summary><p>Not the full product. Enterprise customers can run ingest inside their own VPC so raw payloads never leave their network, with only aggregated results forwarded to Cadence.</p></details>
+      <details><summary>How do you handle a deletion request from one of our end users?</summary><p>Call <code>DELETE /v1/users/{id}</code> or use the workspace UI. Records are removed from primary storage within 24 hours and from backups within 35 days, and you get a completion receipt for your own records.</p></details>
+    </div>
+  </div>
+</section>

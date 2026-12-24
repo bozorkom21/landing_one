@@ -1,0 +1,100 @@
+<section class="psec tint">
+  <div class="wrap">
+    <div class="split" data-reveal>
+      <div class="split-copy">
+        <p class="eyebrow">Step 01 · install</p>
+        <h3>Five minutes, one snippet</h3>
+        <p>Drop the tag in your layout, or install the package your framework already uses. Cadence starts collecting page views, clicks and session boundaries immediately — you don't have to instrument anything to see the first chart.</p>
+        <ul class="ticklist">
+          <li><svg class="ic"><use href="#i-check"/></svg>3.1 kB gzipped, loaded async</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Auto-capture on, opt-out per element</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Backfill the last 90 days from your warehouse</li>
+        </ul>
+        <a class="btn btn-dark" href="/docs">Read the quickstart<svg class="ic"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="split-media">
+        <div class="mediabox mb-b">
+          <div class="mini">
+            <div class="mini-h"><b>Connected sources</b><span class="ghostchip live"><i></i>Streaming</span></div>
+            <div class="mini-row"><span class="mini-name"><i class="dot c1"></i>Web SDK</span><span>1.94M today</span><em>ok</em></div>
+            <div class="mini-row"><span class="mini-name"><i class="dot c2"></i>Mobile</span><span>1.12M today</span><em>ok</em></div>
+            <div class="mini-row"><span class="mini-name"><i class="dot c4"></i>Stripe</span><span>412k today</span><em>ok</em></div>
+            <div class="mini-row"><span class="mini-name"><i class="dot c3"></i>Snowflake</span><span>backfill 90d</span><em>62%</em></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="split rev" data-reveal style="--d:80ms">
+      <div class="split-copy">
+        <p class="eyebrow">Step 02 · model</p>
+        <h3>The schema writes its own first draft</h3>
+        <p>Cadence groups what it receives, spots the near-duplicates — <code>signup_done</code>, <code>SignupComplete</code>, <code>signup-finished</code> — and proposes one name for the set. You approve or rename, and every historical event is remapped, not just the new ones.</p>
+        <ul class="ticklist">
+          <li><svg class="ic"><use href="#i-check"/></svg>Merges apply retroactively to old data</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>PII fields flagged and masked on arrival</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Every rename is logged with who and why</li>
+        </ul>
+      </div>
+      <div class="split-media">
+        <div class="mediabox mb-d">
+          <div class="mini">
+            <div class="mini-h"><b>Suggested merges</b><span class="ghostchip">4 pending</span></div>
+            <div class="mini-row"><span class="mini-name"><i class="dot c1"></i>signup_done</span><span>+ 2 variants</span><em>1.2M</em></div>
+            <div class="mini-row"><span class="mini-name"><i class="dot c2"></i>checkout_started</span><span>+ 3 variants</span><em>860k</em></div>
+            <div class="mini-row"><span class="mini-name"><i class="dot c3"></i>invite_sent</span><span>+ 1 variant</span><em>214k</em></div>
+            <div class="mini-row"><span class="mini-name"><i class="dot c4"></i>board_created</span><span>+ 2 variants</span><em>96k</em></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="split" data-reveal style="--d:80ms">
+      <div class="split-copy">
+        <p class="eyebrow">Step 03 · explore</p>
+        <h3>Ask, look, ask again</h3>
+        <p>Funnels rebuild while you're still moving the mouse. Add a breakdown, drop a step, switch the window from 30 to 90 days — none of it queues, so the shape of the answer stays in your head long enough to be useful.</p>
+        <ul class="ticklist">
+          <li><svg class="ic"><use href="#i-check"/></svg>Plain-English queries with visible SQL</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Any chart becomes a saved metric in one click</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Share a link that keeps the exact filter state</li>
+        </ul>
+      </div>
+      <div class="split-media">
+        <div class="mediabox mb-a">
+          <div class="mini">
+            <div class="mini-h"><b>Signup &rarr; activation</b><span class="ghostchip">Breakdown: plan</span></div>
+            <div class="mini-row"><span class="mini-name"><i class="dot c1"></i>Visited site</span><span class="bar"><i style="width:100%"></i></span><em>128,400</em></div>
+            <div class="mini-row"><span class="mini-name"><i class="dot c2"></i>Created account</span><span class="bar"><i style="width:64%"></i></span><em>41,220</em></div>
+            <div class="mini-row"><span class="mini-name"><i class="dot c3"></i>Activated</span><span class="bar"><i style="width:38%"></i></span><em>18,940</em></div>
+            <div class="mini-row"><span class="mini-name"><i class="dot c4"></i>Upgraded</span><span class="bar"><i style="width:18%"></i></span><em>6,110</em></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="split rev" data-reveal style="--d:80ms">
+      <div class="split-copy">
+        <p class="eyebrow">Step 04 · automate</p>
+        <h3>Stop checking dashboards</h3>
+        <p>A dashboard nobody opens is a dashboard nobody trusts. Cadence learns the normal shape of each saved metric — including its weekly rhythm — and only speaks up when a cohort genuinely breaks its own pattern.</p>
+        <ul class="ticklist">
+          <li><svg class="ic"><use href="#i-check"/></svg>Seasonality-aware, not fixed thresholds</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Routed per metric owner, not one firehose channel</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Monday digest with what actually moved</li>
+        </ul>
+      </div>
+      <div class="split-media">
+        <div class="mediabox mb-c">
+          <div class="mini">
+            <div class="mini-h"><b>Recent alerts</b><span class="ghostchip">2 active</span></div>
+            <div class="mini-row"><span class="mini-name"><i class="dot c1"></i>Checkout drop-off</span><span>Jul 21 cohort</span><em>+12.4%</em></div>
+            <div class="mini-row"><span class="mini-name"><i class="dot c3"></i>Mobile activation</span><span>Android only</span><em>&minus;4.1%</em></div>
+            <div class="mini-row"><span class="mini-name"><i class="dot c4"></i>Trial &rarr; paid</span><span>EU region</span><em>+6.8%</em></div>
+            <div class="mini-row"><span class="mini-name"><i class="dot c2"></i>Weekly digest</span><span>#growth</span><em>Mon 9:00</em></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

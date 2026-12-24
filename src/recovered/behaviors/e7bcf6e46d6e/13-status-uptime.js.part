@@ -1,0 +1,25 @@
+/* ============================================================
+     13 · status — 90-day uptime strips
+     ============================================================ */
+  (function status() {
+    $$('.uptime').forEach(function (strip) {
+      /* comma separated "index:state" pairs, so each service keeps the
+         same history on every load instead of random noise */
+      var marks = {};
+      (strip.getAttribute('data-marks') || '').split(',').forEach(function (pair) {
+        if (!pair) return;
+        var p = pair.split(':');
+        marks[+p[0]] = p[1];
+      });
+      var frag = document.createDocumentFragment();
+      for (var i = 0; i < 90; i++) {
+        var bar = document.createElement('i');
+        if (marks[i]) bar.className = marks[i];
+        bar.title = marks[i] === 'down' ? 'Outage' : marks[i] === 'warn' ? 'Degraded' : 'Operational';
+        frag.appendChild(bar);
+      }
+      strip.appendChild(frag);
+    });
+  })();
+
+  

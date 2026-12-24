@@ -1,0 +1,11 @@
+import C3 from "../../components/layout/HeaderSection-22a5b5eb3b6c.mjs";
+import C4 from "../../components/about/WeGotTiredOfAnalyticsTheatreSection-b5cc1d1433cd.mjs";
+import C5 from "../../components/about/PsecLeadSection-6a12d6209e01.mjs";
+import C6 from "../../components/about/PsecTightSection-49a49e61d291.mjs";
+import C7 from "../../components/about/WhoSBehindItSection-72c53f4f4561.mjs";
+import C8 from "../../components/about/WhatWeActuallyBelieveSection-984e91ce8b77.mjs";
+import C9 from "../../components/about/HowWeGotHereSection-2ecf7c4cc001.mjs";
+import C10 from "../../components/about/BackedByPeopleWhoVeRunProductSection-fdfdaf5565c5.mjs";
+import C11 from "../../components/about/PsecTightSection-01480a9354b9.mjs";
+import C12 from "../../components/about/StartSection-fbf51a6e839d.mjs";
+export const components = {"<!--RECOVERY_SLOT_3-->": C3,"<!--RECOVERY_SLOT_4-->": C4,"<!--RECOVERY_SLOT_5-->": C5,"<!--RECOVERY_SLOT_6-->": C6,"<!--RECOVERY_SLOT_7-->": C7,"<!--RECOVERY_SLOT_8-->": C8,"<!--RECOVERY_SLOT_9-->": C9,"<!--RECOVERY_SLOT_10-->": C10,"<!--RECOVERY_SLOT_11-->": C11,"<!--RECOVERY_SLOT_12-->": C12};

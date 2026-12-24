@@ -1,0 +1,34 @@
+/* ============================================================
+     boot / relayout
+     ============================================================ */
+  function layout() {
+    fitShots();
+    activeStep = -1;
+    if (mqStack.matches) {
+      steps.forEach(function (s) { s.classList.add('is-active'); });
+      visuals.forEach(function (v) { v.classList.add('is-active'); });
+    } else {
+      updateTour();
+    }
+  }
+
+  function boot() {
+    layout();
+    onScroll();
+    if (streamBoot) streamBoot();
+  }
+
+  if (document.readyState === 'complete') boot();
+  else window.addEventListener('load', boot);
+
+  document.addEventListener('DOMContentLoaded', fitShots);
+
+  var rt;
+  window.addEventListener('resize', function () {
+    clearTimeout(rt);
+    rt = setTimeout(layout, 120);
+  });
+
+  /* keep the mockups sharp once webfonts land */
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitShots);
+})();

@@ -1,0 +1,116 @@
+<section class="tour" id="tour">
+  <div class="mesh mesh-tour" aria-hidden="true"></div>
+
+  <div class="tour-wrap" id="tourWrap">
+    <div class="tour-sticky">
+      <div class="wrap">
+
+        <header class="tour-head">
+          <p class="eyebrow" data-reveal>The workflow</p>
+          <h2 data-reveal style="--d:60ms">Watch the day take shape</h2>
+        </header>
+
+        <div class="tour-grid">
+
+        <ol class="steps" id="steps">
+          <li class="step is-active" data-step="0">
+            <span class="step-i">01</span>
+            <h3>Capture everything, cheaply</h3>
+            <p>One snippet, one SDK call, or a warehouse sync. Events, sessions and revenue stream in with the shape already sorted out.</p>
+            <span class="step-bar"><i></i></span>
+          </li>
+          <li class="step" data-step="1">
+            <span class="step-i">02</span>
+            <h3>Explore without waiting</h3>
+            <p>Funnels, paths and segments rebuild in under a second on billions of rows. Change the question mid-thought, keep the flow.</p>
+            <span class="step-bar"><i></i></span>
+          </li>
+          <li class="step" data-step="2">
+            <span class="step-i">03</span>
+            <h3>Get told, don't go looking</h3>
+            <p>Cadence watches every saved metric and pings the right channel the moment a cohort breaks its own pattern.</p>
+            <span class="step-bar"><i></i></span>
+          </li>
+        </ol>
+
+        <div class="stage" id="stage">
+
+          <!-- vis 1 -->
+          <figure class="vis is-active" data-vis="0">
+            <div class="shot-fit">
+            <div class="shot" data-shot="640x452" aria-hidden="true">
+              <div class="panel">
+                <div class="panel-head">
+                  <div><h4>Live ingest</h4><p>4.26M events today · 1,284 sessions open</p></div>
+                  <span class="ghostchip live"><i></i>Streaming</span>
+                </div>
+                <div class="stream">
+                  <ul class="lanes">
+                    <li><i class="ld l1"></i><span>Web SDK</span><b>1.94M</b></li>
+                    <li><i class="ld l2"></i><span>Mobile</span><b>1.12M</b></li>
+                    <li><i class="ld l3"></i><span>Billing</span><b>412k</b></li>
+                    <li><i class="ld l4"></i><span>Warehouse</span><b>788k</b></li>
+                  </ul>
+                  <div class="plot"><canvas id="streamCanvas"></canvas></div>
+                </div>
+                <div class="stream-x"><span>09:00</span><span>12:00</span><span>15:00</span><span>18:00</span><span class="nowlbl">now</span></div>
+              </div>
+            </div>
+            </div>
+          </figure>
+
+          <!-- vis 2 -->
+          <figure class="vis" data-vis="1">
+            <div class="shot-fit">
+            <div class="shot" data-shot="640x452" aria-hidden="true">
+              <div class="panel">
+                <div class="panel-head">
+                  <div><h4>Signup → activation</h4><p>128,400 users · last 30 days</p></div>
+                  <span class="ghostchip">Breakdown: plan</span>
+                </div>
+                <div class="funnel">
+                  <div class="fstep"><span class="fl">Visited site</span><span class="fbar b1" style="--w:100%"></span><span class="fn">128,400</span><span class="fp">100%</span></div>
+                  <div class="fdrop">−67.9% dropped before signup</div>
+                  <div class="fstep"><span class="fl">Created account</span><span class="fbar b2" style="--w:64%"></span><span class="fn">41,220</span><span class="fp">32.1%</span></div>
+                  <div class="fdrop">−54.1% never imported data</div>
+                  <div class="fstep"><span class="fl">Activated</span><span class="fbar b3" style="--w:38%"></span><span class="fn">18,940</span><span class="fp">14.7%</span></div>
+                  <div class="fdrop">−67.7% stalled on invite step</div>
+                  <div class="fstep"><span class="fl">Upgraded to paid</span><span class="fbar b4" style="--w:18%"></span><span class="fn">6,110</span><span class="fp">4.8%</span></div>
+                </div>
+              </div>
+            </div>
+            </div>
+          </figure>
+
+          <!-- vis 3 -->
+          <figure class="vis" data-vis="2">
+            <div class="shot-fit">
+            <div class="shot" data-shot="640x452" aria-hidden="true">
+              <div class="panel">
+                <div class="panel-head">
+                  <div><h4>Weekly retention</h4><p>Cohorts by signup week</p></div>
+                  <span class="ghostchip">Alerts: 2 active</span>
+                </div>
+                <div class="cohort" id="cohort">
+                  <div class="cohort-x"><span>W0</span><span>W1</span><span>W2</span><span>W3</span><span>W4</span><span>W5</span><span>W6</span></div>
+                  <!-- rows injected by script -->
+                </div>
+                <div class="alert">
+                  <span class="alert-ic"><svg class="ic"><use href="#i-bolt"/></svg></span>
+                  <div>
+                    <b>Checkout drop-off up 12.4% for the Jul 21 cohort</b>
+                    <small>Detected 4 min ago · posted to #growth-alerts · 3 people looking</small>
+                  </div>
+                  <span class="ghostchip solid">Open</span>
+                </div>
+              </div>
+            </div>
+            </div>
+          </figure>
+
+        </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,80 @@
+<section class="psec lead">
+  <div class="wrap">
+    <div class="contact">
+      <form class="form" data-demo="Message sent" action="#" method="post" novalidate data-reveal>
+        <div class="field row2">
+          <div class="field">
+            <label for="c-name">Name</label>
+            <input id="c-name" name="name" type="text" autocomplete="name" placeholder="Nora Whitfield" required>
+          </div>
+          <div class="field">
+            <label for="c-email">Work email</label>
+            <input id="c-email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required>
+          </div>
+        </div>
+        <div class="field row2">
+          <div class="field">
+            <label for="c-company">Company</label>
+            <input id="c-company" name="company" type="text" autocomplete="organization" placeholder="Northwind">
+          </div>
+          <div class="field">
+            <label for="c-size">Monthly events</label>
+            <select id="c-size" name="size">
+              <option>Under 100k</option>
+              <option selected>100k &ndash; 2M</option>
+              <option>2M &ndash; 10M</option>
+              <option>10M &ndash; 100M</option>
+              <option>Over 100M</option>
+              <option>No idea yet</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="c-topic">What's this about?</label>
+          <select id="c-topic" name="topic">
+            <option selected>Pricing and plans</option>
+            <option>A technical question</option>
+            <option>Migrating from another tool</option>
+            <option>Security review or DPA</option>
+            <option>Partnership</option>
+            <option>Press</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="c-msg">Message</label>
+          <textarea id="c-msg" name="message" placeholder="We're on Mixpanel, sending about 4M events a month, and we want to move without losing two years of history…" required></textarea>
+        </div>
+        <button class="btn btn-dark" type="submit">Send message<svg class="ic"><use href="#i-arrow"/></svg></button>
+        <p class="form-note">We reply within one business day. Your message goes to a shared inbox read by three people &mdash; it does not go into a CRM sequence.</p>
+      </form>
+
+      <div class="reach" data-reveal style="--d:80ms">
+        <div class="reach-item">
+          <b>Sales</b>
+          <p>Plans, volume pricing, procurement and security questionnaires.</p>
+          <a href="mailto:sales@cadence.dev">sales@cadence.dev</a>
+        </div>
+        <div class="reach-item">
+          <b>Support</b>
+          <p>Anything about a workspace you already have. Paid plans get a four-hour first response.</p>
+          <a href="mailto:support@cadence.dev">support@cadence.dev</a>
+        </div>
+        <div class="reach-item">
+          <b>Security</b>
+          <p>Vulnerability reports and disclosure. PGP key and policy on the security page.</p>
+          <a href="/security">security@cadence.dev</a>
+        </div>
+        <div class="reach-item">
+          <b>Press</b>
+          <p>Interviews, logos and product screenshots at real resolution.</p>
+          <a href="mailto:press@cadence.dev">press@cadence.dev</a>
+        </div>
+        <div class="reach-item">
+          <b>Careers</b>
+          <p>Open roles, plus the pile we re-read whenever a new one opens.</p>
+          <a href="/careers">people@cadence.dev</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

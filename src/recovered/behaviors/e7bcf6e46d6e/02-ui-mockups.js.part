@@ -1,0 +1,23 @@
+/* ============================================================
+     2 · UI mockups
+     every .shot has a fixed design size and is scaled down, so it
+     always reads like a screenshot rather than a reflowed layout
+     ============================================================ */
+  var shots = $$('.shot').map(function (el) {
+    var dim = (el.getAttribute('data-shot') || '0x0').split('x');
+    return { el: el, fit: el.parentElement, w: +dim[0], h: +dim[1] };
+  });
+
+  function fitShots() {
+    shots.forEach(function (s) {
+      if (!s.w || !s.h) return;
+      s.fit.style.maxWidth = s.w + 'px';
+      var avail = s.fit.clientWidth;
+      if (!avail) return;
+      var scale = Math.min(1, avail / s.w);
+      s.el.style.transform = 'scale(' + scale + ')';
+      s.fit.style.height = Math.round(s.h * scale) + 'px';
+    });
+  }
+
+  

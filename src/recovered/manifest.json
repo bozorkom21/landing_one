@@ -1,0 +1,2379 @@
+{
+  "pages": [
+    {
+      "route": "/about",
+      "name": "About",
+      "original": "recovery/original/pages/about.html",
+      "template": "src/recovered/pages/About/document.html",
+      "module": "src/recovered/pages/About/Page.mjs",
+      "slots": [
+        {
+          "start": 1480,
+          "end": 1661,
+          "type": "script",
+          "file": "src/recovered/behaviors/bootstrap-9a37601d1f5a.js",
+          "marker": "<!--RECOVERY_SLOT_0-->"
+        },
+        {
+          "start": 1941,
+          "end": 43919,
+          "type": "style",
+          "file": "src/recovered/styles/base-8ed8f143f3cb.css",
+          "marker": "<!--RECOVERY_SLOT_1-->"
+        },
+        {
+          "start": 43961,
+          "end": 72568,
+          "type": "style",
+          "file": "src/recovered/styles/components-425dcaab341b.css",
+          "marker": "<!--RECOVERY_SLOT_2-->"
+        },
+        {
+          "start": 77274,
+          "end": 78134,
+          "type": "component",
+          "name": "HeaderSection",
+          "component": "src/recovered/components/layout/HeaderSection-22a5b5eb3b6c.mjs",
+          "markup": "src/recovered/components/layout/HeaderSection-22a5b5eb3b6c.html",
+          "hash": "22a5b5eb3b6c",
+          "marker": "<!--RECOVERY_SLOT_3-->"
+        },
+        {
+          "start": 78138,
+          "end": 78770,
+          "type": "component",
+          "name": "WeGotTiredOfAnalyticsTheatreSection",
+          "component": "src/recovered/components/about/WeGotTiredOfAnalyticsTheatreSection-b5cc1d1433cd.mjs",
+          "markup": "src/recovered/components/about/WeGotTiredOfAnalyticsTheatreSection-b5cc1d1433cd.html",
+          "hash": "b5cc1d1433cd",
+          "marker": "<!--RECOVERY_SLOT_4-->"
+        },
+        {
+          "start": 78772,
+          "end": 79905,
+          "type": "component",
+          "name": "PsecLeadSection",
+          "component": "src/recovered/components/about/PsecLeadSection-6a12d6209e01.mjs",
+          "markup": "src/recovered/components/about/PsecLeadSection-6a12d6209e01.html",
+          "hash": "6a12d6209e01",
+          "marker": "<!--RECOVERY_SLOT_5-->"
+        },
+        {
+          "start": 79907,
+          "end": 80469,
+          "type": "component",
+          "name": "PsecTightSection",
+          "component": "src/recovered/components/about/PsecTightSection-49a49e61d291.mjs",
+          "markup": "src/recovered/components/about/PsecTightSection-49a49e61d291.html",
+          "hash": "49a49e61d291",
+          "marker": "<!--RECOVERY_SLOT_6-->"
+        },
+        {
+          "start": 80471,
+          "end": 82386,
+          "type": "component",
+          "name": "WhoSBehindItSection",
+          "component": "src/recovered/components/about/WhoSBehindItSection-72c53f4f4561.mjs",
+          "markup": "src/recovered/components/about/WhoSBehindItSection-72c53f4f4561.html",
+          "hash": "72c53f4f4561",
+          "marker": "<!--RECOVERY_SLOT_7-->"
+        },
+        {
+          "start": 82388,
+          "end": 84107,
+          "type": "component",
+          "name": "WhatWeActuallyBelieveSection",
+          "component": "src/recovered/components/about/WhatWeActuallyBelieveSection-984e91ce8b77.mjs",
+          "markup": "src/recovered/components/about/WhatWeActuallyBelieveSection-984e91ce8b77.html",
+          "hash": "984e91ce8b77",
+          "marker": "<!--RECOVERY_SLOT_8-->"
+        },
+        {
+          "start": 84109,
+          "end": 85240,
+          "type": "component",
+          "name": "HowWeGotHereSection",
+          "component": "src/recovered/components/about/HowWeGotHereSection-2ecf7c4cc001.mjs",
+          "markup": "src/recovered/components/about/HowWeGotHereSection-2ecf7c4cc001.html",
+          "hash": "2ecf7c4cc001",
+          "marker": "<!--RECOVERY_SLOT_9-->"
+        },
+        {
+          "start": 85242,
+          "end": 86170,
+          "type": "component",
+          "name": "BackedByPeopleWhoVeRunProductSection",
+          "component": "src/recovered/components/about/BackedByPeopleWhoVeRunProductSection-fdfdaf5565c5.mjs",
+          "markup": "src/recovered/components/about/BackedByPeopleWhoVeRunProductSection-fdfdaf5565c5.html",
+          "hash": "fdfdaf5565c5",
+          "marker": "<!--RECOVERY_SLOT_10-->"
+        },
+        {
+          "start": 86171,
+          "end": 86889,
+          "type": "component",
+          "name": "PsecTightSection",
+          "component": "src/recovered/components/about/PsecTightSection-01480a9354b9.mjs",
+          "markup": "src/recovered/components/about/PsecTightSection-01480a9354b9.html",
+          "hash": "01480a9354b9",
+          "marker": "<!--RECOVERY_SLOT_11-->"
+        },
+        {
+          "start": 86892,
+          "end": 89299,
+          "type": "component",
+          "name": "StartSection",
+          "component": "src/recovered/components/about/StartSection-fbf51a6e839d.mjs",
+          "markup": "src/recovered/components/about/StartSection-fbf51a6e839d.html",
+          "hash": "fbf51a6e839d",
+          "marker": "<!--RECOVERY_SLOT_12-->"
+        },
+        {
+          "start": 89345,
+          "end": 110716,
+          "type": "behavior",
+          "files": [
+            "src/recovered/behaviors/e7bcf6e46d6e/00-shared-context.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/01-scroll-reveal.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/02-ui-mockups.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/03-sticky-navigation.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/04-docs-toc.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/05-product-tour.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/06-scroll-loop.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/07-counters.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/08-retention-grid.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/09-live-ingest.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/10-pricing-calculator.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/11-changelog-filter.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/12-code-tabs.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/13-status-uptime.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/14-demo-forms.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/15-boot-relayout.js.part"
+          ],
+          "marker": "<!--RECOVERY_SLOT_13-->"
+        }
+      ]
+    },
+    {
+      "route": "/api",
+      "name": "Api",
+      "original": "recovery/original/pages/api.html",
+      "template": "src/recovered/pages/Api/document.html",
+      "module": "src/recovered/pages/Api/Page.mjs",
+      "slots": [
+        {
+          "start": 1489,
+          "end": 1670,
+          "type": "script",
+          "file": "src/recovered/behaviors/bootstrap-9a37601d1f5a.js",
+          "marker": "<!--RECOVERY_SLOT_0-->"
+        },
+        {
+          "start": 1948,
+          "end": 43926,
+          "type": "style",
+          "file": "src/recovered/styles/base-8ed8f143f3cb.css",
+          "marker": "<!--RECOVERY_SLOT_1-->"
+        },
+        {
+          "start": 43968,
+          "end": 72575,
+          "type": "style",
+          "file": "src/recovered/styles/components-425dcaab341b.css",
+          "marker": "<!--RECOVERY_SLOT_2-->"
+        },
+        {
+          "start": 77281,
+          "end": 78159,
+          "type": "component",
+          "name": "HeaderSection",
+          "component": "src/recovered/components/layout/HeaderSection-2c3666ac7dfd.mjs",
+          "markup": "src/recovered/components/layout/HeaderSection-2c3666ac7dfd.html",
+          "hash": "2c3666ac7dfd",
+          "marker": "<!--RECOVERY_SLOT_3-->"
+        },
+        {
+          "start": 78163,
+          "end": 79110,
+          "type": "component",
+          "name": "OneBaseURLNineEndpointsSection",
+          "component": "src/recovered/components/api/OneBaseURLNineEndpointsSection-e3cc5b4593b8.mjs",
+          "markup": "src/recovered/components/api/OneBaseURLNineEndpointsSection-e3cc5b4593b8.html",
+          "hash": "e3cc5b4593b8",
+          "marker": "<!--RECOVERY_SLOT_4-->"
+        },
+        {
+          "start": 79112,
+          "end": 90790,
+          "type": "component",
+          "name": "AuthenticationSection",
+          "component": "src/recovered/components/api/AuthenticationSection-cd4dd11efd36.mjs",
+          "markup": "src/recovered/components/api/AuthenticationSection-cd4dd11efd36.html",
+          "hash": "cd4dd11efd36",
+          "marker": "<!--RECOVERY_SLOT_5-->"
+        },
+        {
+          "start": 90791,
+          "end": 91494,
+          "type": "component",
+          "name": "PsecTightSection",
+          "component": "src/recovered/components/api/PsecTightSection-6e5113be5b2d.mjs",
+          "markup": "src/recovered/components/api/PsecTightSection-6e5113be5b2d.html",
+          "hash": "6e5113be5b2d",
+          "marker": "<!--RECOVERY_SLOT_6-->"
+        },
+        {
+          "start": 91497,
+          "end": 93904,
+          "type": "component",
+          "name": "StartSection",
+          "component": "src/recovered/components/about/StartSection-fbf51a6e839d.mjs",
+          "markup": "src/recovered/components/about/StartSection-fbf51a6e839d.html",
+          "hash": "fbf51a6e839d",
+          "marker": "<!--RECOVERY_SLOT_7-->"
+        },
+        {
+          "start": 93950,
+          "end": 115321,
+          "type": "behavior",
+          "files": [
+            "src/recovered/behaviors/e7bcf6e46d6e/00-shared-context.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/01-scroll-reveal.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/02-ui-mockups.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/03-sticky-navigation.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/04-docs-toc.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/05-product-tour.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/06-scroll-loop.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/07-counters.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/08-retention-grid.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/09-live-ingest.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/10-pricing-calculator.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/11-changelog-filter.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/12-code-tabs.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/13-status-uptime.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/14-demo-forms.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/15-boot-relayout.js.part"
+          ],
+          "marker": "<!--RECOVERY_SLOT_8-->"
+        }
+      ]
+    },
+    {
+      "route": "/blog",
+      "name": "Blog",
+      "original": "recovery/original/pages/blog.html",
+      "template": "src/recovered/pages/Blog/document.html",
+      "module": "src/recovered/pages/Blog/Page.mjs",
+      "slots": [
+        {
+          "start": 1471,
+          "end": 1652,
+          "type": "script",
+          "file": "src/recovered/behaviors/bootstrap-9a37601d1f5a.js",
+          "marker": "<!--RECOVERY_SLOT_0-->"
+        },
+        {
+          "start": 1931,
+          "end": 43909,
+          "type": "style",
+          "file": "src/recovered/styles/base-8ed8f143f3cb.css",
+          "marker": "<!--RECOVERY_SLOT_1-->"
+        },
+        {
+          "start": 43951,
+          "end": 72558,
+          "type": "style",
+          "file": "src/recovered/styles/components-425dcaab341b.css",
+          "marker": "<!--RECOVERY_SLOT_2-->"
+        },
+        {
+          "start": 77264,
+          "end": 78124,
+          "type": "component",
+          "name": "HeaderSection",
+          "component": "src/recovered/components/layout/HeaderSection-22a5b5eb3b6c.mjs",
+          "markup": "src/recovered/components/layout/HeaderSection-22a5b5eb3b6c.html",
+          "hash": "22a5b5eb3b6c",
+          "marker": "<!--RECOVERY_SLOT_3-->"
+        },
+        {
+          "start": 78128,
+          "end": 78762,
+          "type": "component",
+          "name": "NotesFromBuildingTheThingSection",
+          "component": "src/recovered/components/blog/NotesFromBuildingTheThingSection-035ad714af8e.mjs",
+          "markup": "src/recovered/components/blog/NotesFromBuildingTheThingSection-035ad714af8e.html",
+          "hash": "035ad714af8e",
+          "marker": "<!--RECOVERY_SLOT_4-->"
+        },
+        {
+          "start": 78764,
+          "end": 79920,
+          "type": "component",
+          "name": "HowWeMadeFunnelsThreeTimesSection",
+          "component": "src/recovered/components/blog/HowWeMadeFunnelsThreeTimesSection-09f606b68280.mjs",
+          "markup": "src/recovered/components/blog/HowWeMadeFunnelsThreeTimesSection-09f606b68280.html",
+          "hash": "09f606b68280",
+          "marker": "<!--RECOVERY_SLOT_5-->"
+        },
+        {
+          "start": 79922,
+          "end": 84429,
+          "type": "component",
+          "name": "RecentPostsSection",
+          "component": "src/recovered/components/blog/RecentPostsSection-6132de5697ef.mjs",
+          "markup": "src/recovered/components/blog/RecentPostsSection-6132de5697ef.html",
+          "hash": "6132de5697ef",
+          "marker": "<!--RECOVERY_SLOT_6-->"
+        },
+        {
+          "start": 84431,
+          "end": 85138,
+          "type": "component",
+          "name": "PsecTightSection",
+          "component": "src/recovered/components/blog/PsecTightSection-5e42b46fd700.mjs",
+          "markup": "src/recovered/components/blog/PsecTightSection-5e42b46fd700.html",
+          "hash": "5e42b46fd700",
+          "marker": "<!--RECOVERY_SLOT_7-->"
+        },
+        {
+          "start": 85139,
+          "end": 85871,
+          "type": "component",
+          "name": "PsecTightSection",
+          "component": "src/recovered/components/blog/PsecTightSection-279fcde8063d.mjs",
+          "markup": "src/recovered/components/blog/PsecTightSection-279fcde8063d.html",
+          "hash": "279fcde8063d",
+          "marker": "<!--RECOVERY_SLOT_8-->"
+        },
+        {
+          "start": 85874,
+          "end": 88281,
+          "type": "component",
+          "name": "StartSection",
+          "component": "src/recovered/components/about/StartSection-fbf51a6e839d.mjs",
+          "markup": "src/recovered/components/about/StartSection-fbf51a6e839d.html",
+          "hash": "fbf51a6e839d",
+          "marker": "<!--RECOVERY_SLOT_9-->"
+        },
+        {
+          "start": 88327,
+          "end": 109698,
+          "type": "behavior",
+          "files": [
+            "src/recovered/behaviors/e7bcf6e46d6e/00-shared-context.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/01-scroll-reveal.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/02-ui-mockups.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/03-sticky-navigation.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/04-docs-toc.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/05-product-tour.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/06-scroll-loop.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/07-counters.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/08-retention-grid.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/09-live-ingest.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/10-pricing-calculator.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/11-changelog-filter.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/12-code-tabs.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/13-status-uptime.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/14-demo-forms.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/15-boot-relayout.js.part"
+          ],
+          "marker": "<!--RECOVERY_SLOT_10-->"
+        }
+      ]
+    },
+    {
+      "route": "/careers",
+      "name": "Careers",
+      "original": "recovery/original/pages/careers.html",
+      "template": "src/recovered/pages/Careers/document.html",
+      "module": "src/recovered/pages/Careers/Page.mjs",
+      "slots": [
+        {
+          "start": 1498,
+          "end": 1679,
+          "type": "script",
+          "file": "src/recovered/behaviors/bootstrap-9a37601d1f5a.js",
+          "marker": "<!--RECOVERY_SLOT_0-->"
+        },
+        {
+          "start": 1961,
+          "end": 43939,
+          "type": "style",
+          "file": "src/recovered/styles/base-8ed8f143f3cb.css",
+          "marker": "<!--RECOVERY_SLOT_1-->"
+        },
+        {
+          "start": 43981,
+          "end": 72588,
+          "type": "style",
+          "file": "src/recovered/styles/components-425dcaab341b.css",
+          "marker": "<!--RECOVERY_SLOT_2-->"
+        },
+        {
+          "start": 77294,
+          "end": 78154,
+          "type": "component",
+          "name": "HeaderSection",
+          "component": "src/recovered/components/layout/HeaderSection-22a5b5eb3b6c.mjs",
+          "markup": "src/recovered/components/layout/HeaderSection-22a5b5eb3b6c.html",
+          "hash": "22a5b5eb3b6c",
+          "marker": "<!--RECOVERY_SLOT_3-->"
+        },
+        {
+          "start": 78158,
+          "end": 79113,
+          "type": "component",
+          "name": "SmallTeamUnusuallyLargeScopeSection",
+          "component": "src/recovered/components/careers/SmallTeamUnusuallyLargeScopeSection-55588ef693c8.mjs",
+          "markup": "src/recovered/components/careers/SmallTeamUnusuallyLargeScopeSection-55588ef693c8.html",
+          "hash": "55588ef693c8",
+          "marker": "<!--RECOVERY_SLOT_4-->"
+        },
+        {
+          "start": 79115,
+          "end": 80744,
+          "type": "component",
+          "name": "HowWeWorkSection",
+          "component": "src/recovered/components/careers/HowWeWorkSection-8c7e8ce03802.mjs",
+          "markup": "src/recovered/components/careers/HowWeWorkSection-8c7e8ce03802.html",
+          "hash": "8c7e8ce03802",
+          "marker": "<!--RECOVERY_SLOT_5-->"
+        },
+        {
+          "start": 80746,
+          "end": 85006,
+          "type": "component",
+          "name": "RolesSection",
+          "component": "src/recovered/components/careers/RolesSection-ad0567696f18.mjs",
+          "markup": "src/recovered/components/careers/RolesSection-ad0567696f18.html",
+          "hash": "ad0567696f18",
+          "marker": "<!--RECOVERY_SLOT_6-->"
+        },
+        {
+          "start": 85008,
+          "end": 86409,
+          "type": "component",
+          "name": "TheHiringProcessSection",
+          "component": "src/recovered/components/careers/TheHiringProcessSection-2b60a9e98a45.mjs",
+          "markup": "src/recovered/components/careers/TheHiringProcessSection-2b60a9e98a45.html",
+          "hash": "2b60a9e98a45",
+          "marker": "<!--RECOVERY_SLOT_7-->"
+        },
+        {
+          "start": 86410,
+          "end": 87129,
+          "type": "component",
+          "name": "PsecTightSection",
+          "component": "src/recovered/components/careers/PsecTightSection-c81ff1c3bbc5.mjs",
+          "markup": "src/recovered/components/careers/PsecTightSection-c81ff1c3bbc5.html",
+          "hash": "c81ff1c3bbc5",
+          "marker": "<!--RECOVERY_SLOT_8-->"
+        },
+        {
+          "start": 87132,
+          "end": 89539,
+          "type": "component",
+          "name": "StartSection",
+          "component": "src/recovered/components/about/StartSection-fbf51a6e839d.mjs",
+          "markup": "src/recovered/components/about/StartSection-fbf51a6e839d.html",
+          "hash": "fbf51a6e839d",
+          "marker": "<!--RECOVERY_SLOT_9-->"
+        },
+        {
+          "start": 89585,
+          "end": 110956,
+          "type": "behavior",
+          "files": [
+            "src/recovered/behaviors/e7bcf6e46d6e/00-shared-context.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/01-scroll-reveal.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/02-ui-mockups.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/03-sticky-navigation.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/04-docs-toc.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/05-product-tour.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/06-scroll-loop.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/07-counters.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/08-retention-grid.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/09-live-ingest.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/10-pricing-calculator.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/11-changelog-filter.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/12-code-tabs.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/13-status-uptime.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/14-demo-forms.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/15-boot-relayout.js.part"
+          ],
+          "marker": "<!--RECOVERY_SLOT_10-->"
+        }
+      ]
+    },
+    {
+      "route": "/changelog",
+      "name": "Changelog",
+      "original": "recovery/original/pages/changelog.html",
+      "template": "src/recovered/pages/Changelog/document.html",
+      "module": "src/recovered/pages/Changelog/Page.mjs",
+      "slots": [
+        {
+          "start": 1471,
+          "end": 1652,
+          "type": "script",
+          "file": "src/recovered/behaviors/bootstrap-9a37601d1f5a.js",
+          "marker": "<!--RECOVERY_SLOT_0-->"
+        },
+        {
+          "start": 1936,
+          "end": 43914,
+          "type": "style",
+          "file": "src/recovered/styles/base-8ed8f143f3cb.css",
+          "marker": "<!--RECOVERY_SLOT_1-->"
+        },
+        {
+          "start": 43956,
+          "end": 72563,
+          "type": "style",
+          "file": "src/recovered/styles/components-425dcaab341b.css",
+          "marker": "<!--RECOVERY_SLOT_2-->"
+        },
+        {
+          "start": 77269,
+          "end": 78147,
+          "type": "component",
+          "name": "HeaderSection",
+          "component": "src/recovered/components/layout/HeaderSection-509179e8900b.mjs",
+          "markup": "src/recovered/components/layout/HeaderSection-509179e8900b.html",
+          "hash": "509179e8900b",
+          "marker": "<!--RECOVERY_SLOT_3-->"
+        },
+        {
+          "start": 78151,
+          "end": 78836,
+          "type": "component",
+          "name": "EverythingWeShippedNewestFirstSection",
+          "component": "src/recovered/components/changelog/EverythingWeShippedNewestFirstSection-15075168dccb.mjs",
+          "markup": "src/recovered/components/changelog/EverythingWeShippedNewestFirstSection-15075168dccb.html",
+          "hash": "15075168dccb",
+          "marker": "<!--RECOVERY_SLOT_4-->"
+        },
+        {
+          "start": 78838,
+          "end": 86665,
+          "type": "component",
+          "name": "PsecLeadSection",
+          "component": "src/recovered/components/changelog/PsecLeadSection-1d63e8ffa608.mjs",
+          "markup": "src/recovered/components/changelog/PsecLeadSection-1d63e8ffa608.html",
+          "hash": "1d63e8ffa608",
+          "marker": "<!--RECOVERY_SLOT_5-->"
+        },
+        {
+          "start": 86666,
+          "end": 87388,
+          "type": "component",
+          "name": "PsecTightSection",
+          "component": "src/recovered/components/changelog/PsecTightSection-3ac4f85f0c16.mjs",
+          "markup": "src/recovered/components/changelog/PsecTightSection-3ac4f85f0c16.html",
+          "hash": "3ac4f85f0c16",
+          "marker": "<!--RECOVERY_SLOT_6-->"
+        },
+        {
+          "start": 87391,
+          "end": 89798,
+          "type": "component",
+          "name": "StartSection",
+          "component": "src/recovered/components/about/StartSection-fbf51a6e839d.mjs",
+          "markup": "src/recovered/components/about/StartSection-fbf51a6e839d.html",
+          "hash": "fbf51a6e839d",
+          "marker": "<!--RECOVERY_SLOT_7-->"
+        },
+        {
+          "start": 89844,
+          "end": 111215,
+          "type": "behavior",
+          "files": [
+            "src/recovered/behaviors/e7bcf6e46d6e/00-shared-context.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/01-scroll-reveal.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/02-ui-mockups.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/03-sticky-navigation.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/04-docs-toc.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/05-product-tour.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/06-scroll-loop.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/07-counters.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/08-retention-grid.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/09-live-ingest.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/10-pricing-calculator.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/11-changelog-filter.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/12-code-tabs.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/13-status-uptime.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/14-demo-forms.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/15-boot-relayout.js.part"
+          ],
+          "marker": "<!--RECOVERY_SLOT_8-->"
+        }
+      ]
+    },
+    {
+      "route": "/contact",
+      "name": "Contact",
+      "original": "recovery/original/pages/contact.html",
+      "template": "src/recovered/pages/Contact/document.html",
+      "module": "src/recovered/pages/Contact/Page.mjs",
+      "slots": [
+        {
+          "start": 1525,
+          "end": 1706,
+          "type": "script",
+          "file": "src/recovered/behaviors/bootstrap-9a37601d1f5a.js",
+          "marker": "<!--RECOVERY_SLOT_0-->"
+        },
+        {
+          "start": 1988,
+          "end": 43966,
+          "type": "style",
+          "file": "src/recovered/styles/base-8ed8f143f3cb.css",
+          "marker": "<!--RECOVERY_SLOT_1-->"
+        },
+        {
+          "start": 44008,
+          "end": 72615,
+          "type": "style",
+          "file": "src/recovered/styles/components-425dcaab341b.css",
+          "marker": "<!--RECOVERY_SLOT_2-->"
+        },
+        {
+          "start": 77321,
+          "end": 78181,
+          "type": "component",
+          "name": "HeaderSection",
+          "component": "src/recovered/components/layout/HeaderSection-22a5b5eb3b6c.mjs",
+          "markup": "src/recovered/components/layout/HeaderSection-22a5b5eb3b6c.html",
+          "hash": "22a5b5eb3b6c",
+          "marker": "<!--RECOVERY_SLOT_3-->"
+        },
+        {
+          "start": 78185,
+          "end": 78864,
+          "type": "component",
+          "name": "TalkToAPersonWhoUsesSection",
+          "component": "src/recovered/components/contact/TalkToAPersonWhoUsesSection-1616e7faf244.mjs",
+          "markup": "src/recovered/components/contact/TalkToAPersonWhoUsesSection-1616e7faf244.html",
+          "hash": "1616e7faf244",
+          "marker": "<!--RECOVERY_SLOT_4-->"
+        },
+        {
+          "start": 78866,
+          "end": 82465,
+          "type": "component",
+          "name": "PsecLeadSection",
+          "component": "src/recovered/components/contact/PsecLeadSection-6711e71d7373.mjs",
+          "markup": "src/recovered/components/contact/PsecLeadSection-6711e71d7373.html",
+          "hash": "6711e71d7373",
+          "marker": "<!--RECOVERY_SLOT_5-->"
+        },
+        {
+          "start": 82467,
+          "end": 83648,
+          "type": "component",
+          "name": "WhereWeAreSection",
+          "component": "src/recovered/components/contact/WhereWeAreSection-e49835d87b6e.mjs",
+          "markup": "src/recovered/components/contact/WhereWeAreSection-e49835d87b6e.html",
+          "hash": "e49835d87b6e",
+          "marker": "<!--RECOVERY_SLOT_6-->"
+        },
+        {
+          "start": 83649,
+          "end": 84357,
+          "type": "component",
+          "name": "PsecTightSection",
+          "component": "src/recovered/components/contact/PsecTightSection-97ff151efbb3.mjs",
+          "markup": "src/recovered/components/contact/PsecTightSection-97ff151efbb3.html",
+          "hash": "97ff151efbb3",
+          "marker": "<!--RECOVERY_SLOT_7-->"
+        },
+        {
+          "start": 84360,
+          "end": 85660,
+          "type": "component",
+          "name": "StartSection",
+          "component": "src/recovered/components/contact/StartSection-48ed1ab0c63c.mjs",
+          "markup": "src/recovered/components/contact/StartSection-48ed1ab0c63c.html",
+          "hash": "48ed1ab0c63c",
+          "marker": "<!--RECOVERY_SLOT_8-->"
+        },
+        {
+          "start": 85706,
+          "end": 107077,
+          "type": "behavior",
+          "files": [
+            "src/recovered/behaviors/e7bcf6e46d6e/00-shared-context.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/01-scroll-reveal.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/02-ui-mockups.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/03-sticky-navigation.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/04-docs-toc.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/05-product-tour.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/06-scroll-loop.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/07-counters.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/08-retention-grid.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/09-live-ingest.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/10-pricing-calculator.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/11-changelog-filter.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/12-code-tabs.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/13-status-uptime.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/14-demo-forms.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/15-boot-relayout.js.part"
+          ],
+          "marker": "<!--RECOVERY_SLOT_9-->"
+        }
+      ]
+    },
+    {
+      "route": "/docs",
+      "name": "Docs",
+      "original": "recovery/original/pages/docs.html",
+      "template": "src/recovered/pages/Docs/document.html",
+      "module": "src/recovered/pages/Docs/Page.mjs",
+      "slots": [
+        {
+          "start": 1456,
+          "end": 1637,
+          "type": "script",
+          "file": "src/recovered/behaviors/bootstrap-9a37601d1f5a.js",
+          "marker": "<!--RECOVERY_SLOT_0-->"
+        },
+        {
+          "start": 1916,
+          "end": 43894,
+          "type": "style",
+          "file": "src/recovered/styles/base-8ed8f143f3cb.css",
+          "marker": "<!--RECOVERY_SLOT_1-->"
+        },
+        {
+          "start": 43936,
+          "end": 72543,
+          "type": "style",
+          "file": "src/recovered/styles/components-425dcaab341b.css",
+          "marker": "<!--RECOVERY_SLOT_2-->"
+        },
+        {
+          "start": 77249,
+          "end": 78127,
+          "type": "component",
+          "name": "HeaderSection",
+          "component": "src/recovered/components/layout/HeaderSection-2c3666ac7dfd.mjs",
+          "markup": "src/recovered/components/layout/HeaderSection-2c3666ac7dfd.html",
+          "hash": "2c3666ac7dfd",
+          "marker": "<!--RECOVERY_SLOT_3-->"
+        },
+        {
+          "start": 78131,
+          "end": 78818,
+          "type": "component",
+          "name": "UpAndRunningBeforeYourCoffeeSection",
+          "component": "src/recovered/components/docs/UpAndRunningBeforeYourCoffeeSection-0a295de277f9.mjs",
+          "markup": "src/recovered/components/docs/UpAndRunningBeforeYourCoffeeSection-0a295de277f9.html",
+          "hash": "0a295de277f9",
+          "marker": "<!--RECOVERY_SLOT_4-->"
+        },
+        {
+          "start": 78820,
+          "end": 90201,
+          "type": "component",
+          "name": "QuickstartSection",
+          "component": "src/recovered/components/docs/QuickstartSection-0fe6b502563d.mjs",
+          "markup": "src/recovered/components/docs/QuickstartSection-0fe6b502563d.html",
+          "hash": "0fe6b502563d",
+          "marker": "<!--RECOVERY_SLOT_5-->"
+        },
+        {
+          "start": 90202,
+          "end": 90924,
+          "type": "component",
+          "name": "PsecTightSection",
+          "component": "src/recovered/components/docs/PsecTightSection-9ad669cbb258.mjs",
+          "markup": "src/recovered/components/docs/PsecTightSection-9ad669cbb258.html",
+          "hash": "9ad669cbb258",
+          "marker": "<!--RECOVERY_SLOT_6-->"
+        },
+        {
+          "start": 90927,
+          "end": 93334,
+          "type": "component",
+          "name": "StartSection",
+          "component": "src/recovered/components/about/StartSection-fbf51a6e839d.mjs",
+          "markup": "src/recovered/components/about/StartSection-fbf51a6e839d.html",
+          "hash": "fbf51a6e839d",
+          "marker": "<!--RECOVERY_SLOT_7-->"
+        },
+        {
+          "start": 93380,
+          "end": 114751,
+          "type": "behavior",
+          "files": [
+            "src/recovered/behaviors/e7bcf6e46d6e/00-shared-context.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/01-scroll-reveal.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/02-ui-mockups.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/03-sticky-navigation.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/04-docs-toc.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/05-product-tour.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/06-scroll-loop.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/07-counters.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/08-retention-grid.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/09-live-ingest.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/10-pricing-calculator.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/11-changelog-filter.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/12-code-tabs.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/13-status-uptime.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/14-demo-forms.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/15-boot-relayout.js.part"
+          ],
+          "marker": "<!--RECOVERY_SLOT_8-->"
+        }
+      ]
+    },
+    {
+      "route": "/features",
+      "name": "Features",
+      "original": "recovery/original/pages/features.html",
+      "template": "src/recovered/pages/Features/document.html",
+      "module": "src/recovered/pages/Features/Page.mjs",
+      "slots": [
+        {
+          "start": 1552,
+          "end": 1733,
+          "type": "script",
+          "file": "src/recovered/behaviors/bootstrap-9a37601d1f5a.js",
+          "marker": "<!--RECOVERY_SLOT_0-->"
+        },
+        {
+          "start": 2016,
+          "end": 43994,
+          "type": "style",
+          "file": "src/recovered/styles/base-8ed8f143f3cb.css",
+          "marker": "<!--RECOVERY_SLOT_1-->"
+        },
+        {
+          "start": 44036,
+          "end": 72643,
+          "type": "style",
+          "file": "src/recovered/styles/components-425dcaab341b.css",
+          "marker": "<!--RECOVERY_SLOT_2-->"
+        },
+        {
+          "start": 77349,
+          "end": 78227,
+          "type": "component",
+          "name": "HeaderSection",
+          "component": "src/recovered/components/layout/HeaderSection-509179e8900b.mjs",
+          "markup": "src/recovered/components/layout/HeaderSection-509179e8900b.html",
+          "hash": "509179e8900b",
+          "marker": "<!--RECOVERY_SLOT_3-->"
+        },
+        {
+          "start": 78231,
+          "end": 79182,
+          "type": "component",
+          "name": "EverythingCadenceDoesAndNothingItSection",
+          "component": "src/recovered/components/features/EverythingCadenceDoesAndNothingItSection-2316aa7eaec5.mjs",
+          "markup": "src/recovered/components/features/EverythingCadenceDoesAndNothingItSection-2316aa7eaec5.html",
+          "hash": "2316aa7eaec5",
+          "marker": "<!--RECOVERY_SLOT_4-->"
+        },
+        {
+          "start": 79184,
+          "end": 83021,
+          "type": "component",
+          "name": "PsecLeadSection",
+          "component": "src/recovered/components/features/PsecLeadSection-e1bb63dae343.mjs",
+          "markup": "src/recovered/components/features/PsecLeadSection-e1bb63dae343.html",
+          "hash": "e1bb63dae343",
+          "marker": "<!--RECOVERY_SLOT_5-->"
+        },
+        {
+          "start": 83023,
+          "end": 86270,
+          "type": "component",
+          "name": "PsecTintSection",
+          "component": "src/recovered/components/features/PsecTintSection-640e62c29126.mjs",
+          "markup": "src/recovered/components/features/PsecTintSection-640e62c29126.html",
+          "hash": "640e62c29126",
+          "marker": "<!--RECOVERY_SLOT_6-->"
+        },
+        {
+          "start": 86272,
+          "end": 88122,
+          "type": "component",
+          "name": "HowItComparesSection",
+          "component": "src/recovered/components/features/HowItComparesSection-6d289eb65a9f.mjs",
+          "markup": "src/recovered/components/features/HowItComparesSection-6d289eb65a9f.html",
+          "hash": "6d289eb65a9f",
+          "marker": "<!--RECOVERY_SLOT_7-->"
+        },
+        {
+          "start": 88124,
+          "end": 90726,
+          "type": "component",
+          "name": "PlugsIntoWhatYouAlreadyRunSection",
+          "component": "src/recovered/components/features/PlugsIntoWhatYouAlreadyRunSection-993849aa08d2.mjs",
+          "markup": "src/recovered/components/features/PlugsIntoWhatYouAlreadyRunSection-993849aa08d2.html",
+          "hash": "993849aa08d2",
+          "marker": "<!--RECOVERY_SLOT_8-->"
+        },
+        {
+          "start": 90727,
+          "end": 91455,
+          "type": "component",
+          "name": "PsecTightSection",
+          "component": "src/recovered/components/features/PsecTightSection-6a3cfbc5edc7.mjs",
+          "markup": "src/recovered/components/features/PsecTightSection-6a3cfbc5edc7.html",
+          "hash": "6a3cfbc5edc7",
+          "marker": "<!--RECOVERY_SLOT_9-->"
+        },
+        {
+          "start": 91458,
+          "end": 93865,
+          "type": "component",
+          "name": "StartSection",
+          "component": "src/recovered/components/about/StartSection-fbf51a6e839d.mjs",
+          "markup": "src/recovered/components/about/StartSection-fbf51a6e839d.html",
+          "hash": "fbf51a6e839d",
+          "marker": "<!--RECOVERY_SLOT_10-->"
+        },
+        {
+          "start": 93911,
+          "end": 115282,
+          "type": "behavior",
+          "files": [
+            "src/recovered/behaviors/e7bcf6e46d6e/00-shared-context.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/01-scroll-reveal.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/02-ui-mockups.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/03-sticky-navigation.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/04-docs-toc.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/05-product-tour.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/06-scroll-loop.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/07-counters.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/08-retention-grid.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/09-live-ingest.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/10-pricing-calculator.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/11-changelog-filter.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/12-code-tabs.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/13-status-uptime.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/14-demo-forms.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/15-boot-relayout.js.part"
+          ],
+          "marker": "<!--RECOVERY_SLOT_11-->"
+        }
+      ]
+    },
+    {
+      "route": "/how-it-works",
+      "name": "HowItWorks",
+      "original": "recovery/original/pages/how-it-works.html",
+      "template": "src/recovered/pages/HowItWorks/document.html",
+      "module": "src/recovered/pages/HowItWorks/Page.mjs",
+      "slots": [
+        {
+          "start": 1591,
+          "end": 1772,
+          "type": "script",
+          "file": "src/recovered/behaviors/bootstrap-9a37601d1f5a.js",
+          "marker": "<!--RECOVERY_SLOT_0-->"
+        },
+        {
+          "start": 2059,
+          "end": 44037,
+          "type": "style",
+          "file": "src/recovered/styles/base-8ed8f143f3cb.css",
+          "marker": "<!--RECOVERY_SLOT_1-->"
+        },
+        {
+          "start": 44079,
+          "end": 72686,
+          "type": "style",
+          "file": "src/recovered/styles/components-425dcaab341b.css",
+          "marker": "<!--RECOVERY_SLOT_2-->"
+        },
+        {
+          "start": 77392,
+          "end": 78270,
+          "type": "component",
+          "name": "HeaderSection",
+          "component": "src/recovered/components/layout/HeaderSection-38012860e310.mjs",
+          "markup": "src/recovered/components/layout/HeaderSection-38012860e310.html",
+          "hash": "38012860e310",
+          "marker": "<!--RECOVERY_SLOT_3-->"
+        },
+        {
+          "start": 78274,
+          "end": 78981,
+          "type": "component",
+          "name": "FourStepsNoneOfThemTakeSection",
+          "component": "src/recovered/components/how-it-works/FourStepsNoneOfThemTakeSection-3ff718621e2f.mjs",
+          "markup": "src/recovered/components/how-it-works/FourStepsNoneOfThemTakeSection-3ff718621e2f.html",
+          "hash": "3ff718621e2f",
+          "marker": "<!--RECOVERY_SLOT_4-->"
+        },
+        {
+          "start": 78983,
+          "end": 79769,
+          "type": "component",
+          "name": "PsecLeadSection",
+          "component": "src/recovered/components/how-it-works/PsecLeadSection-91d23ad61a43.mjs",
+          "markup": "src/recovered/components/how-it-works/PsecLeadSection-91d23ad61a43.html",
+          "hash": "91d23ad61a43",
+          "marker": "<!--RECOVERY_SLOT_5-->"
+        },
+        {
+          "start": 79771,
+          "end": 86550,
+          "type": "component",
+          "name": "PsecTintSection",
+          "component": "src/recovered/components/how-it-works/PsecTintSection-bec7f2d15172.mjs",
+          "markup": "src/recovered/components/how-it-works/PsecTintSection-bec7f2d15172.html",
+          "hash": "bec7f2d15172",
+          "marker": "<!--RECOVERY_SLOT_6-->"
+        },
+        {
+          "start": 86552,
+          "end": 87869,
+          "type": "component",
+          "name": "WhatTheFirstMonthUsuallyLooksSection",
+          "component": "src/recovered/components/how-it-works/WhatTheFirstMonthUsuallyLooksSection-df733efb9290.mjs",
+          "markup": "src/recovered/components/how-it-works/WhatTheFirstMonthUsuallyLooksSection-df733efb9290.html",
+          "hash": "df733efb9290",
+          "marker": "<!--RECOVERY_SLOT_7-->"
+        },
+        {
+          "start": 87871,
+          "end": 88435,
+          "type": "component",
+          "name": "PsecTintSection",
+          "component": "src/recovered/components/how-it-works/PsecTintSection-424e4e42f50a.mjs",
+          "markup": "src/recovered/components/how-it-works/PsecTintSection-424e4e42f50a.html",
+          "hash": "424e4e42f50a",
+          "marker": "<!--RECOVERY_SLOT_8-->"
+        },
+        {
+          "start": 88437,
+          "end": 90341,
+          "type": "component",
+          "name": "QuestionsPeopleAskOnTheFirstSection",
+          "component": "src/recovered/components/how-it-works/QuestionsPeopleAskOnTheFirstSection-7f9e83809711.mjs",
+          "markup": "src/recovered/components/how-it-works/QuestionsPeopleAskOnTheFirstSection-7f9e83809711.html",
+          "hash": "7f9e83809711",
+          "marker": "<!--RECOVERY_SLOT_9-->"
+        },
+        {
+          "start": 90342,
+          "end": 91080,
+          "type": "component",
+          "name": "PsecTightSection",
+          "component": "src/recovered/components/how-it-works/PsecTightSection-fcf48c4bca7e.mjs",
+          "markup": "src/recovered/components/how-it-works/PsecTightSection-fcf48c4bca7e.html",
+          "hash": "fcf48c4bca7e",
+          "marker": "<!--RECOVERY_SLOT_10-->"
+        },
+        {
+          "start": 91083,
+          "end": 93490,
+          "type": "component",
+          "name": "StartSection",
+          "component": "src/recovered/components/about/StartSection-fbf51a6e839d.mjs",
+          "markup": "src/recovered/components/about/StartSection-fbf51a6e839d.html",
+          "hash": "fbf51a6e839d",
+          "marker": "<!--RECOVERY_SLOT_11-->"
+        },
+        {
+          "start": 93536,
+          "end": 114907,
+          "type": "behavior",
+          "files": [
+            "src/recovered/behaviors/e7bcf6e46d6e/00-shared-context.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/01-scroll-reveal.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/02-ui-mockups.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/03-sticky-navigation.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/04-docs-toc.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/05-product-tour.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/06-scroll-loop.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/07-counters.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/08-retention-grid.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/09-live-ingest.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/10-pricing-calculator.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/11-changelog-filter.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/12-code-tabs.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/13-status-uptime.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/14-demo-forms.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/15-boot-relayout.js.part"
+          ],
+          "marker": "<!--RECOVERY_SLOT_12-->"
+        }
+      ]
+    },
+    {
+      "route": "/",
+      "name": "Home",
+      "original": "recovery/original/pages/index.html",
+      "template": "src/recovered/pages/Home/document.html",
+      "module": "src/recovered/pages/Home/Page.mjs",
+      "slots": [
+        {
+          "start": 1562,
+          "end": 1743,
+          "type": "script",
+          "file": "src/recovered/behaviors/bootstrap-9a37601d1f5a.js",
+          "marker": "<!--RECOVERY_SLOT_0-->"
+        },
+        {
+          "start": 2022,
+          "end": 44000,
+          "type": "style",
+          "file": "src/recovered/styles/base-8ed8f143f3cb.css",
+          "marker": "<!--RECOVERY_SLOT_1-->"
+        },
+        {
+          "start": 44042,
+          "end": 72649,
+          "type": "style",
+          "file": "src/recovered/styles/components-425dcaab341b.css",
+          "marker": "<!--RECOVERY_SLOT_2-->"
+        },
+        {
+          "start": 79957,
+          "end": 80886,
+          "type": "component",
+          "name": "HeaderSection",
+          "component": "src/recovered/components/layout/HeaderSection-aacd26c89117.mjs",
+          "markup": "src/recovered/components/layout/HeaderSection-aacd26c89117.html",
+          "hash": "aacd26c89117",
+          "marker": "<!--RECOVERY_SLOT_3-->"
+        },
+        {
+          "start": 80933,
+          "end": 91452,
+          "type": "component",
+          "name": "TopSection",
+          "component": "src/recovered/components/home/TopSection-04d52e93803a.mjs",
+          "markup": "src/recovered/components/home/TopSection-04d52e93803a.html",
+          "hash": "04d52e93803a",
+          "marker": "<!--RECOVERY_SLOT_4-->"
+        },
+        {
+          "start": 91501,
+          "end": 94756,
+          "type": "component",
+          "name": "FeaturesSection",
+          "component": "src/recovered/components/home/FeaturesSection-e764163af393.mjs",
+          "markup": "src/recovered/components/home/FeaturesSection-e764163af393.html",
+          "hash": "e764163af393",
+          "marker": "<!--RECOVERY_SLOT_5-->"
+        },
+        {
+          "start": 94825,
+          "end": 100354,
+          "type": "component",
+          "name": "TourSection",
+          "component": "src/recovered/components/home/TourSection-ab8fcc08d2c5.mjs",
+          "markup": "src/recovered/components/home/TourSection-ab8fcc08d2c5.html",
+          "hash": "ab8fcc08d2c5",
+          "marker": "<!--RECOVERY_SLOT_6-->"
+        },
+        {
+          "start": 100400,
+          "end": 103257,
+          "type": "component",
+          "name": "ProofSection",
+          "component": "src/recovered/components/home/ProofSection-6980ff139a4d.mjs",
+          "markup": "src/recovered/components/home/ProofSection-6980ff139a4d.html",
+          "hash": "6980ff139a4d",
+          "marker": "<!--RECOVERY_SLOT_7-->"
+        },
+        {
+          "start": 103310,
+          "end": 105708,
+          "type": "component",
+          "name": "StartSection",
+          "component": "src/recovered/components/home/StartSection-3b34fd1ae887.mjs",
+          "markup": "src/recovered/components/home/StartSection-3b34fd1ae887.html",
+          "hash": "3b34fd1ae887",
+          "marker": "<!--RECOVERY_SLOT_8-->"
+        },
+        {
+          "start": 105754,
+          "end": 127125,
+          "type": "behavior",
+          "files": [
+            "src/recovered/behaviors/e7bcf6e46d6e/00-shared-context.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/01-scroll-reveal.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/02-ui-mockups.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/03-sticky-navigation.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/04-docs-toc.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/05-product-tour.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/06-scroll-loop.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/07-counters.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/08-retention-grid.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/09-live-ingest.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/10-pricing-calculator.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/11-changelog-filter.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/12-code-tabs.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/13-status-uptime.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/14-demo-forms.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/15-boot-relayout.js.part"
+          ],
+          "marker": "<!--RECOVERY_SLOT_9-->"
+        }
+      ]
+    },
+    {
+      "route": "/pricing",
+      "name": "Pricing",
+      "original": "recovery/original/pages/pricing.html",
+      "template": "src/recovered/pages/Pricing/document.html",
+      "module": "src/recovered/pages/Pricing/Page.mjs",
+      "slots": [
+        {
+          "start": 1555,
+          "end": 1736,
+          "type": "script",
+          "file": "src/recovered/behaviors/bootstrap-9a37601d1f5a.js",
+          "marker": "<!--RECOVERY_SLOT_0-->"
+        },
+        {
+          "start": 2018,
+          "end": 43996,
+          "type": "style",
+          "file": "src/recovered/styles/base-8ed8f143f3cb.css",
+          "marker": "<!--RECOVERY_SLOT_1-->"
+        },
+        {
+          "start": 44038,
+          "end": 72645,
+          "type": "style",
+          "file": "src/recovered/styles/components-425dcaab341b.css",
+          "marker": "<!--RECOVERY_SLOT_2-->"
+        },
+        {
+          "start": 77351,
+          "end": 78229,
+          "type": "component",
+          "name": "HeaderSection",
+          "component": "src/recovered/components/layout/HeaderSection-0c64209c5860.mjs",
+          "markup": "src/recovered/components/layout/HeaderSection-0c64209c5860.html",
+          "hash": "0c64209c5860",
+          "marker": "<!--RECOVERY_SLOT_3-->"
+        },
+        {
+          "start": 78233,
+          "end": 79283,
+          "type": "component",
+          "name": "PricedOnEventsNeverOnSeatsSection",
+          "component": "src/recovered/components/pricing/PricedOnEventsNeverOnSeatsSection-3b8b89c31047.mjs",
+          "markup": "src/recovered/components/pricing/PricedOnEventsNeverOnSeatsSection-3b8b89c31047.html",
+          "hash": "3b8b89c31047",
+          "marker": "<!--RECOVERY_SLOT_4-->"
+        },
+        {
+          "start": 79285,
+          "end": 83653,
+          "type": "component",
+          "name": "PsecLeadSection",
+          "component": "src/recovered/components/pricing/PsecLeadSection-7106ead62bac.mjs",
+          "markup": "src/recovered/components/pricing/PsecLeadSection-7106ead62bac.html",
+          "hash": "7106ead62bac",
+          "marker": "<!--RECOVERY_SLOT_5-->"
+        },
+        {
+          "start": 83655,
+          "end": 84582,
+          "type": "component",
+          "name": "PsecTightSection",
+          "component": "src/recovered/components/pricing/PsecTightSection-c18eff25f635.mjs",
+          "markup": "src/recovered/components/pricing/PsecTightSection-c18eff25f635.html",
+          "hash": "c18eff25f635",
+          "marker": "<!--RECOVERY_SLOT_6-->"
+        },
+        {
+          "start": 84584,
+          "end": 90215,
+          "type": "component",
+          "name": "EveryPlanSideBySideSection",
+          "component": "src/recovered/components/pricing/EveryPlanSideBySideSection-069e55df9f4b.mjs",
+          "markup": "src/recovered/components/pricing/EveryPlanSideBySideSection-069e55df9f4b.html",
+          "hash": "069e55df9f4b",
+          "marker": "<!--RECOVERY_SLOT_7-->"
+        },
+        {
+          "start": 90217,
+          "end": 92280,
+          "type": "component",
+          "name": "BillingQuestionsSection",
+          "component": "src/recovered/components/pricing/BillingQuestionsSection-853352d535ef.mjs",
+          "markup": "src/recovered/components/pricing/BillingQuestionsSection-853352d535ef.html",
+          "hash": "853352d535ef",
+          "marker": "<!--RECOVERY_SLOT_8-->"
+        },
+        {
+          "start": 92281,
+          "end": 93015,
+          "type": "component",
+          "name": "PsecTightSection",
+          "component": "src/recovered/components/pricing/PsecTightSection-3f87f09b9111.mjs",
+          "markup": "src/recovered/components/pricing/PsecTightSection-3f87f09b9111.html",
+          "hash": "3f87f09b9111",
+          "marker": "<!--RECOVERY_SLOT_9-->"
+        },
+        {
+          "start": 93018,
+          "end": 95425,
+          "type": "component",
+          "name": "StartSection",
+          "component": "src/recovered/components/about/StartSection-fbf51a6e839d.mjs",
+          "markup": "src/recovered/components/about/StartSection-fbf51a6e839d.html",
+          "hash": "fbf51a6e839d",
+          "marker": "<!--RECOVERY_SLOT_10-->"
+        },
+        {
+          "start": 95471,
+          "end": 116842,
+          "type": "behavior",
+          "files": [
+            "src/recovered/behaviors/e7bcf6e46d6e/00-shared-context.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/01-scroll-reveal.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/02-ui-mockups.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/03-sticky-navigation.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/04-docs-toc.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/05-product-tour.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/06-scroll-loop.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/07-counters.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/08-retention-grid.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/09-live-ingest.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/10-pricing-calculator.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/11-changelog-filter.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/12-code-tabs.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/13-status-uptime.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/14-demo-forms.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/15-boot-relayout.js.part"
+          ],
+          "marker": "<!--RECOVERY_SLOT_11-->"
+        }
+      ]
+    },
+    {
+      "route": "/privacy",
+      "name": "Privacy",
+      "original": "recovery/original/pages/privacy.html",
+      "template": "src/recovered/pages/Privacy/document.html",
+      "module": "src/recovered/pages/Privacy/Page.mjs",
+      "slots": [
+        {
+          "start": 1480,
+          "end": 1661,
+          "type": "script",
+          "file": "src/recovered/behaviors/bootstrap-9a37601d1f5a.js",
+          "marker": "<!--RECOVERY_SLOT_0-->"
+        },
+        {
+          "start": 1943,
+          "end": 43921,
+          "type": "style",
+          "file": "src/recovered/styles/base-8ed8f143f3cb.css",
+          "marker": "<!--RECOVERY_SLOT_1-->"
+        },
+        {
+          "start": 43963,
+          "end": 72570,
+          "type": "style",
+          "file": "src/recovered/styles/components-425dcaab341b.css",
+          "marker": "<!--RECOVERY_SLOT_2-->"
+        },
+        {
+          "start": 77276,
+          "end": 78136,
+          "type": "component",
+          "name": "HeaderSection",
+          "component": "src/recovered/components/layout/HeaderSection-22a5b5eb3b6c.mjs",
+          "markup": "src/recovered/components/layout/HeaderSection-22a5b5eb3b6c.html",
+          "hash": "22a5b5eb3b6c",
+          "marker": "<!--RECOVERY_SLOT_3-->"
+        },
+        {
+          "start": 78140,
+          "end": 78744,
+          "type": "component",
+          "name": "PrivacyPolicySection",
+          "component": "src/recovered/components/privacy/PrivacyPolicySection-2af4109476dd.mjs",
+          "markup": "src/recovered/components/privacy/PrivacyPolicySection-2af4109476dd.html",
+          "hash": "2af4109476dd",
+          "marker": "<!--RECOVERY_SLOT_4-->"
+        },
+        {
+          "start": 78746,
+          "end": 87596,
+          "type": "component",
+          "name": "1WhoIsResponsibleForWhatSection",
+          "component": "src/recovered/components/privacy/1WhoIsResponsibleForWhatSection-e871fde362f1.mjs",
+          "markup": "src/recovered/components/privacy/1WhoIsResponsibleForWhatSection-e871fde362f1.html",
+          "hash": "e871fde362f1",
+          "marker": "<!--RECOVERY_SLOT_5-->"
+        },
+        {
+          "start": 87597,
+          "end": 88295,
+          "type": "component",
+          "name": "PsecTightSection",
+          "component": "src/recovered/components/privacy/PsecTightSection-93854af34dfd.mjs",
+          "markup": "src/recovered/components/privacy/PsecTightSection-93854af34dfd.html",
+          "hash": "93854af34dfd",
+          "marker": "<!--RECOVERY_SLOT_6-->"
+        },
+        {
+          "start": 88298,
+          "end": 89598,
+          "type": "component",
+          "name": "StartSection",
+          "component": "src/recovered/components/contact/StartSection-48ed1ab0c63c.mjs",
+          "markup": "src/recovered/components/contact/StartSection-48ed1ab0c63c.html",
+          "hash": "48ed1ab0c63c",
+          "marker": "<!--RECOVERY_SLOT_7-->"
+        },
+        {
+          "start": 89644,
+          "end": 111015,
+          "type": "behavior",
+          "files": [
+            "src/recovered/behaviors/e7bcf6e46d6e/00-shared-context.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/01-scroll-reveal.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/02-ui-mockups.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/03-sticky-navigation.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/04-docs-toc.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/05-product-tour.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/06-scroll-loop.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/07-counters.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/08-retention-grid.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/09-live-ingest.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/10-pricing-calculator.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/11-changelog-filter.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/12-code-tabs.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/13-status-uptime.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/14-demo-forms.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/15-boot-relayout.js.part"
+          ],
+          "marker": "<!--RECOVERY_SLOT_8-->"
+        }
+      ]
+    },
+    {
+      "route": "/security",
+      "name": "Security",
+      "original": "recovery/original/pages/security.html",
+      "template": "src/recovered/pages/Security/document.html",
+      "module": "src/recovered/pages/Security/Page.mjs",
+      "slots": [
+        {
+          "start": 1537,
+          "end": 1718,
+          "type": "script",
+          "file": "src/recovered/behaviors/bootstrap-9a37601d1f5a.js",
+          "marker": "<!--RECOVERY_SLOT_0-->"
+        },
+        {
+          "start": 2001,
+          "end": 43979,
+          "type": "style",
+          "file": "src/recovered/styles/base-8ed8f143f3cb.css",
+          "marker": "<!--RECOVERY_SLOT_1-->"
+        },
+        {
+          "start": 44021,
+          "end": 72628,
+          "type": "style",
+          "file": "src/recovered/styles/components-425dcaab341b.css",
+          "marker": "<!--RECOVERY_SLOT_2-->"
+        },
+        {
+          "start": 77334,
+          "end": 78194,
+          "type": "component",
+          "name": "HeaderSection",
+          "component": "src/recovered/components/layout/HeaderSection-22a5b5eb3b6c.mjs",
+          "markup": "src/recovered/components/layout/HeaderSection-22a5b5eb3b6c.html",
+          "hash": "22a5b5eb3b6c",
+          "marker": "<!--RECOVERY_SLOT_3-->"
+        },
+        {
+          "start": 78198,
+          "end": 78879,
+          "type": "component",
+          "name": "BoringInTheGoodWaySection",
+          "component": "src/recovered/components/security/BoringInTheGoodWaySection-994b7896fe84.mjs",
+          "markup": "src/recovered/components/security/BoringInTheGoodWaySection-994b7896fe84.html",
+          "hash": "994b7896fe84",
+          "marker": "<!--RECOVERY_SLOT_4-->"
+        },
+        {
+          "start": 78881,
+          "end": 80012,
+          "type": "component",
+          "name": "PsecLeadSection",
+          "component": "src/recovered/components/security/PsecLeadSection-f81ea81681f3.mjs",
+          "markup": "src/recovered/components/security/PsecLeadSection-f81ea81681f3.html",
+          "hash": "f81ea81681f3",
+          "marker": "<!--RECOVERY_SLOT_5-->"
+        },
+        {
+          "start": 80014,
+          "end": 82332,
+          "type": "component",
+          "name": "HowWeHandleYourDataSection",
+          "component": "src/recovered/components/security/HowWeHandleYourDataSection-825961baab01.mjs",
+          "markup": "src/recovered/components/security/HowWeHandleYourDataSection-825961baab01.html",
+          "hash": "825961baab01",
+          "marker": "<!--RECOVERY_SLOT_6-->"
+        },
+        {
+          "start": 82334,
+          "end": 83569,
+          "type": "component",
+          "name": "SubProcessorsSection",
+          "component": "src/recovered/components/security/SubProcessorsSection-fdd053c8ce94.mjs",
+          "markup": "src/recovered/components/security/SubProcessorsSection-fdd053c8ce94.html",
+          "hash": "fdd053c8ce94",
+          "marker": "<!--RECOVERY_SLOT_7-->"
+        },
+        {
+          "start": 83571,
+          "end": 85376,
+          "type": "component",
+          "name": "PsecSection",
+          "component": "src/recovered/components/security/PsecSection-a61214f86004.mjs",
+          "markup": "src/recovered/components/security/PsecSection-a61214f86004.html",
+          "hash": "a61214f86004",
+          "marker": "<!--RECOVERY_SLOT_8-->"
+        },
+        {
+          "start": 85378,
+          "end": 87232,
+          "type": "component",
+          "name": "CommonQuestionsFromSecurityReviewsSection",
+          "component": "src/recovered/components/security/CommonQuestionsFromSecurityReviewsSection-ae53f4902792.mjs",
+          "markup": "src/recovered/components/security/CommonQuestionsFromSecurityReviewsSection-ae53f4902792.html",
+          "hash": "ae53f4902792",
+          "marker": "<!--RECOVERY_SLOT_9-->"
+        },
+        {
+          "start": 87233,
+          "end": 87918,
+          "type": "component",
+          "name": "PsecTightSection",
+          "component": "src/recovered/components/security/PsecTightSection-848918501228.mjs",
+          "markup": "src/recovered/components/security/PsecTightSection-848918501228.html",
+          "hash": "848918501228",
+          "marker": "<!--RECOVERY_SLOT_10-->"
+        },
+        {
+          "start": 87921,
+          "end": 90328,
+          "type": "component",
+          "name": "StartSection",
+          "component": "src/recovered/components/about/StartSection-fbf51a6e839d.mjs",
+          "markup": "src/recovered/components/about/StartSection-fbf51a6e839d.html",
+          "hash": "fbf51a6e839d",
+          "marker": "<!--RECOVERY_SLOT_11-->"
+        },
+        {
+          "start": 90374,
+          "end": 111745,
+          "type": "behavior",
+          "files": [
+            "src/recovered/behaviors/e7bcf6e46d6e/00-shared-context.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/01-scroll-reveal.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/02-ui-mockups.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/03-sticky-navigation.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/04-docs-toc.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/05-product-tour.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/06-scroll-loop.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/07-counters.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/08-retention-grid.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/09-live-ingest.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/10-pricing-calculator.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/11-changelog-filter.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/12-code-tabs.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/13-status-uptime.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/14-demo-forms.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/15-boot-relayout.js.part"
+          ],
+          "marker": "<!--RECOVERY_SLOT_12-->"
+        }
+      ]
+    },
+    {
+      "route": "/status",
+      "name": "Status",
+      "original": "recovery/original/pages/status.html",
+      "template": "src/recovered/pages/Status/document.html",
+      "module": "src/recovered/pages/Status/Page.mjs",
+      "slots": [
+        {
+          "start": 1465,
+          "end": 1646,
+          "type": "script",
+          "file": "src/recovered/behaviors/bootstrap-9a37601d1f5a.js",
+          "marker": "<!--RECOVERY_SLOT_0-->"
+        },
+        {
+          "start": 1927,
+          "end": 43905,
+          "type": "style",
+          "file": "src/recovered/styles/base-8ed8f143f3cb.css",
+          "marker": "<!--RECOVERY_SLOT_1-->"
+        },
+        {
+          "start": 43947,
+          "end": 72554,
+          "type": "style",
+          "file": "src/recovered/styles/components-425dcaab341b.css",
+          "marker": "<!--RECOVERY_SLOT_2-->"
+        },
+        {
+          "start": 77260,
+          "end": 78120,
+          "type": "component",
+          "name": "HeaderSection",
+          "component": "src/recovered/components/layout/HeaderSection-22a5b5eb3b6c.mjs",
+          "markup": "src/recovered/components/layout/HeaderSection-22a5b5eb3b6c.html",
+          "hash": "22a5b5eb3b6c",
+          "marker": "<!--RECOVERY_SLOT_3-->"
+        },
+        {
+          "start": 78124,
+          "end": 78808,
+          "type": "component",
+          "name": "AllSystemsOperationalSection",
+          "component": "src/recovered/components/status/AllSystemsOperationalSection-02a5859672ab.mjs",
+          "markup": "src/recovered/components/status/AllSystemsOperationalSection-02a5859672ab.html",
+          "hash": "02a5859672ab",
+          "marker": "<!--RECOVERY_SLOT_4-->"
+        },
+        {
+          "start": 78810,
+          "end": 79044,
+          "type": "component",
+          "name": "PsecLeadSection",
+          "component": "src/recovered/components/status/PsecLeadSection-bcc518c37c5d.mjs",
+          "markup": "src/recovered/components/status/PsecLeadSection-bcc518c37c5d.html",
+          "hash": "bcc518c37c5d",
+          "marker": "<!--RECOVERY_SLOT_5-->"
+        },
+        {
+          "start": 79046,
+          "end": 79520,
+          "type": "component",
+          "name": "PsecTightSection",
+          "component": "src/recovered/components/status/PsecTightSection-94b72cf49f6f.mjs",
+          "markup": "src/recovered/components/status/PsecTightSection-94b72cf49f6f.html",
+          "hash": "94b72cf49f6f",
+          "marker": "<!--RECOVERY_SLOT_6-->"
+        },
+        {
+          "start": 79522,
+          "end": 82005,
+          "type": "component",
+          "name": "ServicesSection",
+          "component": "src/recovered/components/status/ServicesSection-95374338df91.mjs",
+          "markup": "src/recovered/components/status/ServicesSection-95374338df91.html",
+          "hash": "95374338df91",
+          "marker": "<!--RECOVERY_SLOT_7-->"
+        },
+        {
+          "start": 82007,
+          "end": 84573,
+          "type": "component",
+          "name": "IncidentHistorySection",
+          "component": "src/recovered/components/status/IncidentHistorySection-ee39f9187bf4.mjs",
+          "markup": "src/recovered/components/status/IncidentHistorySection-ee39f9187bf4.html",
+          "hash": "ee39f9187bf4",
+          "marker": "<!--RECOVERY_SLOT_8-->"
+        },
+        {
+          "start": 84574,
+          "end": 85287,
+          "type": "component",
+          "name": "PsecTightSection",
+          "component": "src/recovered/components/status/PsecTightSection-6c64a0eee9cc.mjs",
+          "markup": "src/recovered/components/status/PsecTightSection-6c64a0eee9cc.html",
+          "hash": "6c64a0eee9cc",
+          "marker": "<!--RECOVERY_SLOT_9-->"
+        },
+        {
+          "start": 85290,
+          "end": 86590,
+          "type": "component",
+          "name": "StartSection",
+          "component": "src/recovered/components/contact/StartSection-48ed1ab0c63c.mjs",
+          "markup": "src/recovered/components/contact/StartSection-48ed1ab0c63c.html",
+          "hash": "48ed1ab0c63c",
+          "marker": "<!--RECOVERY_SLOT_10-->"
+        },
+        {
+          "start": 86636,
+          "end": 108007,
+          "type": "behavior",
+          "files": [
+            "src/recovered/behaviors/e7bcf6e46d6e/00-shared-context.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/01-scroll-reveal.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/02-ui-mockups.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/03-sticky-navigation.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/04-docs-toc.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/05-product-tour.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/06-scroll-loop.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/07-counters.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/08-retention-grid.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/09-live-ingest.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/10-pricing-calculator.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/11-changelog-filter.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/12-code-tabs.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/13-status-uptime.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/14-demo-forms.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/15-boot-relayout.js.part"
+          ],
+          "marker": "<!--RECOVERY_SLOT_11-->"
+        }
+      ]
+    },
+    {
+      "route": "/terms",
+      "name": "Terms",
+      "original": "recovery/original/pages/terms.html",
+      "template": "src/recovered/pages/Terms/document.html",
+      "module": "src/recovered/pages/Terms/Page.mjs",
+      "slots": [
+        {
+          "start": 1477,
+          "end": 1658,
+          "type": "script",
+          "file": "src/recovered/behaviors/bootstrap-9a37601d1f5a.js",
+          "marker": "<!--RECOVERY_SLOT_0-->"
+        },
+        {
+          "start": 1938,
+          "end": 43916,
+          "type": "style",
+          "file": "src/recovered/styles/base-8ed8f143f3cb.css",
+          "marker": "<!--RECOVERY_SLOT_1-->"
+        },
+        {
+          "start": 43958,
+          "end": 72565,
+          "type": "style",
+          "file": "src/recovered/styles/components-425dcaab341b.css",
+          "marker": "<!--RECOVERY_SLOT_2-->"
+        },
+        {
+          "start": 77271,
+          "end": 78131,
+          "type": "component",
+          "name": "HeaderSection",
+          "component": "src/recovered/components/layout/HeaderSection-22a5b5eb3b6c.mjs",
+          "markup": "src/recovered/components/layout/HeaderSection-22a5b5eb3b6c.html",
+          "hash": "22a5b5eb3b6c",
+          "marker": "<!--RECOVERY_SLOT_3-->"
+        },
+        {
+          "start": 78135,
+          "end": 78739,
+          "type": "component",
+          "name": "TermsOfServiceSection",
+          "component": "src/recovered/components/terms/TermsOfServiceSection-d95ddd1d9787.mjs",
+          "markup": "src/recovered/components/terms/TermsOfServiceSection-d95ddd1d9787.html",
+          "hash": "d95ddd1d9787",
+          "marker": "<!--RECOVERY_SLOT_4-->"
+        },
+        {
+          "start": 78741,
+          "end": 87144,
+          "type": "component",
+          "name": "1TheAgreementSection",
+          "component": "src/recovered/components/terms/1TheAgreementSection-41fa95ddee95.mjs",
+          "markup": "src/recovered/components/terms/1TheAgreementSection-41fa95ddee95.html",
+          "hash": "41fa95ddee95",
+          "marker": "<!--RECOVERY_SLOT_5-->"
+        },
+        {
+          "start": 87145,
+          "end": 87843,
+          "type": "component",
+          "name": "PsecTightSection",
+          "component": "src/recovered/components/terms/PsecTightSection-bf5c46a3aa16.mjs",
+          "markup": "src/recovered/components/terms/PsecTightSection-bf5c46a3aa16.html",
+          "hash": "bf5c46a3aa16",
+          "marker": "<!--RECOVERY_SLOT_6-->"
+        },
+        {
+          "start": 87846,
+          "end": 89146,
+          "type": "component",
+          "name": "StartSection",
+          "component": "src/recovered/components/contact/StartSection-48ed1ab0c63c.mjs",
+          "markup": "src/recovered/components/contact/StartSection-48ed1ab0c63c.html",
+          "hash": "48ed1ab0c63c",
+          "marker": "<!--RECOVERY_SLOT_7-->"
+        },
+        {
+          "start": 89192,
+          "end": 110563,
+          "type": "behavior",
+          "files": [
+            "src/recovered/behaviors/e7bcf6e46d6e/00-shared-context.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/01-scroll-reveal.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/02-ui-mockups.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/03-sticky-navigation.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/04-docs-toc.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/05-product-tour.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/06-scroll-loop.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/07-counters.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/08-retention-grid.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/09-live-ingest.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/10-pricing-calculator.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/11-changelog-filter.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/12-code-tabs.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/13-status-uptime.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/14-demo-forms.js.part",
+            "src/recovered/behaviors/e7bcf6e46d6e/15-boot-relayout.js.part"
+          ],
+          "marker": "<!--RECOVERY_SLOT_8-->"
+        }
+      ]
+    }
+  ],
+  "styles": [
+    "src/recovered/styles/base-8ed8f143f3cb.css",
+    "src/recovered/styles/components-425dcaab341b.css"
+  ],
+  "behaviorGroups": [
+    [
+      "src/recovered/behaviors/e7bcf6e46d6e/00-shared-context.js.part",
+      "src/recovered/behaviors/e7bcf6e46d6e/01-scroll-reveal.js.part",
+      "src/recovered/behaviors/e7bcf6e46d6e/02-ui-mockups.js.part",
+      "src/recovered/behaviors/e7bcf6e46d6e/03-sticky-navigation.js.part",
+      "src/recovered/behaviors/e7bcf6e46d6e/04-docs-toc.js.part",
+      "src/recovered/behaviors/e7bcf6e46d6e/05-product-tour.js.part",
+      "src/recovered/behaviors/e7bcf6e46d6e/06-scroll-loop.js.part",
+      "src/recovered/behaviors/e7bcf6e46d6e/07-counters.js.part",
+      "src/recovered/behaviors/e7bcf6e46d6e/08-retention-grid.js.part",
+      "src/recovered/behaviors/e7bcf6e46d6e/09-live-ingest.js.part",
+      "src/recovered/behaviors/e7bcf6e46d6e/10-pricing-calculator.js.part",
+      "src/recovered/behaviors/e7bcf6e46d6e/11-changelog-filter.js.part",
+      "src/recovered/behaviors/e7bcf6e46d6e/12-code-tabs.js.part",
+      "src/recovered/behaviors/e7bcf6e46d6e/13-status-uptime.js.part",
+      "src/recovered/behaviors/e7bcf6e46d6e/14-demo-forms.js.part",
+      "src/recovered/behaviors/e7bcf6e46d6e/15-boot-relayout.js.part"
+    ]
+  ],
+  "uniqueComponents": [
+    {
+      "name": "HeaderSection",
+      "component": "src/recovered/components/layout/HeaderSection-22a5b5eb3b6c.mjs",
+      "markup": "src/recovered/components/layout/HeaderSection-22a5b5eb3b6c.html",
+      "hash": "22a5b5eb3b6c"
+    },
+    {
+      "name": "WeGotTiredOfAnalyticsTheatreSection",
+      "component": "src/recovered/components/about/WeGotTiredOfAnalyticsTheatreSection-b5cc1d1433cd.mjs",
+      "markup": "src/recovered/components/about/WeGotTiredOfAnalyticsTheatreSection-b5cc1d1433cd.html",
+      "hash": "b5cc1d1433cd"
+    },
+    {
+      "name": "PsecLeadSection",
+      "component": "src/recovered/components/about/PsecLeadSection-6a12d6209e01.mjs",
+      "markup": "src/recovered/components/about/PsecLeadSection-6a12d6209e01.html",
+      "hash": "6a12d6209e01"
+    },
+    {
+      "name": "PsecTightSection",
+      "component": "src/recovered/components/about/PsecTightSection-49a49e61d291.mjs",
+      "markup": "src/recovered/components/about/PsecTightSection-49a49e61d291.html",
+      "hash": "49a49e61d291"
+    },
+    {
+      "name": "WhoSBehindItSection",
+      "component": "src/recovered/components/about/WhoSBehindItSection-72c53f4f4561.mjs",
+      "markup": "src/recovered/components/about/WhoSBehindItSection-72c53f4f4561.html",
+      "hash": "72c53f4f4561"
+    },
+    {
+      "name": "WhatWeActuallyBelieveSection",
+      "component": "src/recovered/components/about/WhatWeActuallyBelieveSection-984e91ce8b77.mjs",
+      "markup": "src/recovered/components/about/WhatWeActuallyBelieveSection-984e91ce8b77.html",
+      "hash": "984e91ce8b77"
+    },
+    {
+      "name": "HowWeGotHereSection",
+      "component": "src/recovered/components/about/HowWeGotHereSection-2ecf7c4cc001.mjs",
+      "markup": "src/recovered/components/about/HowWeGotHereSection-2ecf7c4cc001.html",
+      "hash": "2ecf7c4cc001"
+    },
+    {
+      "name": "BackedByPeopleWhoVeRunProductSection",
+      "component": "src/recovered/components/about/BackedByPeopleWhoVeRunProductSection-fdfdaf5565c5.mjs",
+      "markup": "src/recovered/components/about/BackedByPeopleWhoVeRunProductSection-fdfdaf5565c5.html",
+      "hash": "fdfdaf5565c5"
+    },
+    {
+      "name": "PsecTightSection",
+      "component": "src/recovered/components/about/PsecTightSection-01480a9354b9.mjs",
+      "markup": "src/recovered/components/about/PsecTightSection-01480a9354b9.html",
+      "hash": "01480a9354b9"
+    },
+    {
+      "name": "StartSection",
+      "component": "src/recovered/components/about/StartSection-fbf51a6e839d.mjs",
+      "markup": "src/recovered/components/about/StartSection-fbf51a6e839d.html",
+      "hash": "fbf51a6e839d"
+    },
+    {
+      "name": "HeaderSection",
+      "component": "src/recovered/components/layout/HeaderSection-2c3666ac7dfd.mjs",
+      "markup": "src/recovered/components/layout/HeaderSection-2c3666ac7dfd.html",
+      "hash": "2c3666ac7dfd"
+    },
+    {
+      "name": "OneBaseURLNineEndpointsSection",
+      "component": "src/recovered/components/api/OneBaseURLNineEndpointsSection-e3cc5b4593b8.mjs",
+      "markup": "src/recovered/components/api/OneBaseURLNineEndpointsSection-e3cc5b4593b8.html",
+      "hash": "e3cc5b4593b8"
+    },
+    {
+      "name": "AuthenticationSection",
+      "component": "src/recovered/components/api/AuthenticationSection-cd4dd11efd36.mjs",
+      "markup": "src/recovered/components/api/AuthenticationSection-cd4dd11efd36.html",
+      "hash": "cd4dd11efd36"
+    },
+    {
+      "name": "PsecTightSection",
+      "component": "src/recovered/components/api/PsecTightSection-6e5113be5b2d.mjs",
+      "markup": "src/recovered/components/api/PsecTightSection-6e5113be5b2d.html",
+      "hash": "6e5113be5b2d"
+    },
+    {
+      "name": "NotesFromBuildingTheThingSection",
+      "component": "src/recovered/components/blog/NotesFromBuildingTheThingSection-035ad714af8e.mjs",
+      "markup": "src/recovered/components/blog/NotesFromBuildingTheThingSection-035ad714af8e.html",
+      "hash": "035ad714af8e"
+    },
+    {
+      "name": "HowWeMadeFunnelsThreeTimesSection",
+      "component": "src/recovered/components/blog/HowWeMadeFunnelsThreeTimesSection-09f606b68280.mjs",
+      "markup": "src/recovered/components/blog/HowWeMadeFunnelsThreeTimesSection-09f606b68280.html",
+      "hash": "09f606b68280"
+    },
+    {
+      "name": "RecentPostsSection",
+      "component": "src/recovered/components/blog/RecentPostsSection-6132de5697ef.mjs",
+      "markup": "src/recovered/components/blog/RecentPostsSection-6132de5697ef.html",
+      "hash": "6132de5697ef"
+    },
+    {
+      "name": "PsecTightSection",
+      "component": "src/recovered/components/blog/PsecTightSection-5e42b46fd700.mjs",
+      "markup": "src/recovered/components/blog/PsecTightSection-5e42b46fd700.html",
+      "hash": "5e42b46fd700"
+    },
+    {
+      "name": "PsecTightSection",
+      "component": "src/recovered/components/blog/PsecTightSection-279fcde8063d.mjs",
+      "markup": "src/recovered/components/blog/PsecTightSection-279fcde8063d.html",
+      "hash": "279fcde8063d"
+    },
+    {
+      "name": "SmallTeamUnusuallyLargeScopeSection",
+      "component": "src/recovered/components/careers/SmallTeamUnusuallyLargeScopeSection-55588ef693c8.mjs",
+      "markup": "src/recovered/components/careers/SmallTeamUnusuallyLargeScopeSection-55588ef693c8.html",
+      "hash": "55588ef693c8"
+    },
+    {
+      "name": "HowWeWorkSection",
+      "component": "src/recovered/components/careers/HowWeWorkSection-8c7e8ce03802.mjs",
+      "markup": "src/recovered/components/careers/HowWeWorkSection-8c7e8ce03802.html",
+      "hash": "8c7e8ce03802"
+    },
+    {
+      "name": "RolesSection",
+      "component": "src/recovered/components/careers/RolesSection-ad0567696f18.mjs",
+      "markup": "src/recovered/components/careers/RolesSection-ad0567696f18.html",
+      "hash": "ad0567696f18"
+    },
+    {
+      "name": "TheHiringProcessSection",
+      "component": "src/recovered/components/careers/TheHiringProcessSection-2b60a9e98a45.mjs",
+      "markup": "src/recovered/components/careers/TheHiringProcessSection-2b60a9e98a45.html",
+      "hash": "2b60a9e98a45"
+    },
+    {
+      "name": "PsecTightSection",
+      "component": "src/recovered/components/careers/PsecTightSection-c81ff1c3bbc5.mjs",
+      "markup": "src/recovered/components/careers/PsecTightSection-c81ff1c3bbc5.html",
+      "hash": "c81ff1c3bbc5"
+    },
+    {
+      "name": "HeaderSection",
+      "component": "src/recovered/components/layout/HeaderSection-509179e8900b.mjs",
+      "markup": "src/recovered/components/layout/HeaderSection-509179e8900b.html",
+      "hash": "509179e8900b"
+    },
+    {
+      "name": "EverythingWeShippedNewestFirstSection",
+      "component": "src/recovered/components/changelog/EverythingWeShippedNewestFirstSection-15075168dccb.mjs",
+      "markup": "src/recovered/components/changelog/EverythingWeShippedNewestFirstSection-15075168dccb.html",
+      "hash": "15075168dccb"
+    },
+    {
+      "name": "PsecLeadSection",
+      "component": "src/recovered/components/changelog/PsecLeadSection-1d63e8ffa608.mjs",
+      "markup": "src/recovered/components/changelog/PsecLeadSection-1d63e8ffa608.html",
+      "hash": "1d63e8ffa608"
+    },
+    {
+      "name": "PsecTightSection",
+      "component": "src/recovered/components/changelog/PsecTightSection-3ac4f85f0c16.mjs",
+      "markup": "src/recovered/components/changelog/PsecTightSection-3ac4f85f0c16.html",
+      "hash": "3ac4f85f0c16"
+    },
+    {
+      "name": "TalkToAPersonWhoUsesSection",
+      "component": "src/recovered/components/contact/TalkToAPersonWhoUsesSection-1616e7faf244.mjs",
+      "markup": "src/recovered/components/contact/TalkToAPersonWhoUsesSection-1616e7faf244.html",
+      "hash": "1616e7faf244"
+    },
+    {
+      "name": "PsecLeadSection",
+      "component": "src/recovered/components/contact/PsecLeadSection-6711e71d7373.mjs",
+      "markup": "src/recovered/components/contact/PsecLeadSection-6711e71d7373.html",
+      "hash": "6711e71d7373"
+    },
+    {
+      "name": "WhereWeAreSection",
+      "component": "src/recovered/components/contact/WhereWeAreSection-e49835d87b6e.mjs",
+      "markup": "src/recovered/components/contact/WhereWeAreSection-e49835d87b6e.html",
+      "hash": "e49835d87b6e"
+    },
+    {
+      "name": "PsecTightSection",
+      "component": "src/recovered/components/contact/PsecTightSection-97ff151efbb3.mjs",
+      "markup": "src/recovered/components/contact/PsecTightSection-97ff151efbb3.html",
+      "hash": "97ff151efbb3"
+    },
+    {
+      "name": "StartSection",
+      "component": "src/recovered/components/contact/StartSection-48ed1ab0c63c.mjs",
+      "markup": "src/recovered/components/contact/StartSection-48ed1ab0c63c.html",
+      "hash": "48ed1ab0c63c"
+    },
+    {
+      "name": "UpAndRunningBeforeYourCoffeeSection",
+      "component": "src/recovered/components/docs/UpAndRunningBeforeYourCoffeeSection-0a295de277f9.mjs",
+      "markup": "src/recovered/components/docs/UpAndRunningBeforeYourCoffeeSection-0a295de277f9.html",
+      "hash": "0a295de277f9"
+    },
+    {
+      "name": "QuickstartSection",
+      "component": "src/recovered/components/docs/QuickstartSection-0fe6b502563d.mjs",
+      "markup": "src/recovered/components/docs/QuickstartSection-0fe6b502563d.html",
+      "hash": "0fe6b502563d"
+    },
+    {
+      "name": "PsecTightSection",
+      "component": "src/recovered/components/docs/PsecTightSection-9ad669cbb258.mjs",
+      "markup": "src/recovered/components/docs/PsecTightSection-9ad669cbb258.html",
+      "hash": "9ad669cbb258"
+    },
+    {
+      "name": "EverythingCadenceDoesAndNothingItSection",
+      "component": "src/recovered/components/features/EverythingCadenceDoesAndNothingItSection-2316aa7eaec5.mjs",
+      "markup": "src/recovered/components/features/EverythingCadenceDoesAndNothingItSection-2316aa7eaec5.html",
+      "hash": "2316aa7eaec5"
+    },
+    {
+      "name": "PsecLeadSection",
+      "component": "src/recovered/components/features/PsecLeadSection-e1bb63dae343.mjs",
+      "markup": "src/recovered/components/features/PsecLeadSection-e1bb63dae343.html",
+      "hash": "e1bb63dae343"
+    },
+    {
+      "name": "PsecTintSection",
+      "component": "src/recovered/components/features/PsecTintSection-640e62c29126.mjs",
+      "markup": "src/recovered/components/features/PsecTintSection-640e62c29126.html",
+      "hash": "640e62c29126"
+    },
+    {
+      "name": "HowItComparesSection",
+      "component": "src/recovered/components/features/HowItComparesSection-6d289eb65a9f.mjs",
+      "markup": "src/recovered/components/features/HowItComparesSection-6d289eb65a9f.html",
+      "hash": "6d289eb65a9f"
+    },
+    {
+      "name": "PlugsIntoWhatYouAlreadyRunSection",
+      "component": "src/recovered/components/features/PlugsIntoWhatYouAlreadyRunSection-993849aa08d2.mjs",
+      "markup": "src/recovered/components/features/PlugsIntoWhatYouAlreadyRunSection-993849aa08d2.html",
+      "hash": "993849aa08d2"
+    },
+    {
+      "name": "PsecTightSection",
+      "component": "src/recovered/components/features/PsecTightSection-6a3cfbc5edc7.mjs",
+      "markup": "src/recovered/components/features/PsecTightSection-6a3cfbc5edc7.html",
+      "hash": "6a3cfbc5edc7"
+    },
+    {
+      "name": "HeaderSection",
+      "component": "src/recovered/components/layout/HeaderSection-38012860e310.mjs",
+      "markup": "src/recovered/components/layout/HeaderSection-38012860e310.html",
+      "hash": "38012860e310"
+    },
+    {
+      "name": "FourStepsNoneOfThemTakeSection",
+      "component": "src/recovered/components/how-it-works/FourStepsNoneOfThemTakeSection-3ff718621e2f.mjs",
+      "markup": "src/recovered/components/how-it-works/FourStepsNoneOfThemTakeSection-3ff718621e2f.html",
+      "hash": "3ff718621e2f"
+    },
+    {
+      "name": "PsecLeadSection",
+      "component": "src/recovered/components/how-it-works/PsecLeadSection-91d23ad61a43.mjs",
+      "markup": "src/recovered/components/how-it-works/PsecLeadSection-91d23ad61a43.html",
+      "hash": "91d23ad61a43"
+    },
+    {
+      "name": "PsecTintSection",
+      "component": "src/recovered/components/how-it-works/PsecTintSection-bec7f2d15172.mjs",
+      "markup": "src/recovered/components/how-it-works/PsecTintSection-bec7f2d15172.html",
+      "hash": "bec7f2d15172"
+    },
+    {
+      "name": "WhatTheFirstMonthUsuallyLooksSection",
+      "component": "src/recovered/components/how-it-works/WhatTheFirstMonthUsuallyLooksSection-df733efb9290.mjs",
+      "markup": "src/recovered/components/how-it-works/WhatTheFirstMonthUsuallyLooksSection-df733efb9290.html",
+      "hash": "df733efb9290"
+    },
+    {
+      "name": "PsecTintSection",
+      "component": "src/recovered/components/how-it-works/PsecTintSection-424e4e42f50a.mjs",
+      "markup": "src/recovered/components/how-it-works/PsecTintSection-424e4e42f50a.html",
+      "hash": "424e4e42f50a"
+    },
+    {
+      "name": "QuestionsPeopleAskOnTheFirstSection",
+      "component": "src/recovered/components/how-it-works/QuestionsPeopleAskOnTheFirstSection-7f9e83809711.mjs",
+      "markup": "src/recovered/components/how-it-works/QuestionsPeopleAskOnTheFirstSection-7f9e83809711.html",
+      "hash": "7f9e83809711"
+    },
+    {
+      "name": "PsecTightSection",
+      "component": "src/recovered/components/how-it-works/PsecTightSection-fcf48c4bca7e.mjs",
+      "markup": "src/recovered/components/how-it-works/PsecTightSection-fcf48c4bca7e.html",
+      "hash": "fcf48c4bca7e"
+    },
+    {
+      "name": "HeaderSection",
+      "component": "src/recovered/components/layout/HeaderSection-aacd26c89117.mjs",
+      "markup": "src/recovered/components/layout/HeaderSection-aacd26c89117.html",
+      "hash": "aacd26c89117"
+    },
+    {
+      "name": "TopSection",
+      "component": "src/recovered/components/home/TopSection-04d52e93803a.mjs",
+      "markup": "src/recovered/components/home/TopSection-04d52e93803a.html",
+      "hash": "04d52e93803a"
+    },
+    {
+      "name": "FeaturesSection",
+      "component": "src/recovered/components/home/FeaturesSection-e764163af393.mjs",
+      "markup": "src/recovered/components/home/FeaturesSection-e764163af393.html",
+      "hash": "e764163af393"
+    },
+    {
+      "name": "TourSection",
+      "component": "src/recovered/components/home/TourSection-ab8fcc08d2c5.mjs",
+      "markup": "src/recovered/components/home/TourSection-ab8fcc08d2c5.html",
+      "hash": "ab8fcc08d2c5"
+    },
+    {
+      "name": "ProofSection",
+      "component": "src/recovered/components/home/ProofSection-6980ff139a4d.mjs",
+      "markup": "src/recovered/components/home/ProofSection-6980ff139a4d.html",
+      "hash": "6980ff139a4d"
+    },
+    {
+      "name": "StartSection",
+      "component": "src/recovered/components/home/StartSection-3b34fd1ae887.mjs",
+      "markup": "src/recovered/components/home/StartSection-3b34fd1ae887.html",
+      "hash": "3b34fd1ae887"
+    },
+    {
+      "name": "HeaderSection",
+      "component": "src/recovered/components/layout/HeaderSection-0c64209c5860.mjs",
+      "markup": "src/recovered/components/layout/HeaderSection-0c64209c5860.html",
+      "hash": "0c64209c5860"
+    },
+    {
+      "name": "PricedOnEventsNeverOnSeatsSection",
+      "component": "src/recovered/components/pricing/PricedOnEventsNeverOnSeatsSection-3b8b89c31047.mjs",
+      "markup": "src/recovered/components/pricing/PricedOnEventsNeverOnSeatsSection-3b8b89c31047.html",
+      "hash": "3b8b89c31047"
+    },
+    {
+      "name": "PsecLeadSection",
+      "component": "src/recovered/components/pricing/PsecLeadSection-7106ead62bac.mjs",
+      "markup": "src/recovered/components/pricing/PsecLeadSection-7106ead62bac.html",
+      "hash": "7106ead62bac"
+    },
+    {
+      "name": "PsecTightSection",
+      "component": "src/recovered/components/pricing/PsecTightSection-c18eff25f635.mjs",
+      "markup": "src/recovered/components/pricing/PsecTightSection-c18eff25f635.html",
+      "hash": "c18eff25f635"
+    },
+    {
+      "name": "EveryPlanSideBySideSection",
+      "component": "src/recovered/components/pricing/EveryPlanSideBySideSection-069e55df9f4b.mjs",
+      "markup": "src/recovered/components/pricing/EveryPlanSideBySideSection-069e55df9f4b.html",
+      "hash": "069e55df9f4b"
+    },
+    {
+      "name": "BillingQuestionsSection",
+      "component": "src/recovered/components/pricing/BillingQuestionsSection-853352d535ef.mjs",
+      "markup": "src/recovered/components/pricing/BillingQuestionsSection-853352d535ef.html",
+      "hash": "853352d535ef"
+    },
+    {
+      "name": "PsecTightSection",
+      "component": "src/recovered/components/pricing/PsecTightSection-3f87f09b9111.mjs",
+      "markup": "src/recovered/components/pricing/PsecTightSection-3f87f09b9111.html",
+      "hash": "3f87f09b9111"
+    },
+    {
+      "name": "PrivacyPolicySection",
+      "component": "src/recovered/components/privacy/PrivacyPolicySection-2af4109476dd.mjs",
+      "markup": "src/recovered/components/privacy/PrivacyPolicySection-2af4109476dd.html",
+      "hash": "2af4109476dd"
+    },
+    {
+      "name": "1WhoIsResponsibleForWhatSection",
+      "component": "src/recovered/components/privacy/1WhoIsResponsibleForWhatSection-e871fde362f1.mjs",
+      "markup": "src/recovered/components/privacy/1WhoIsResponsibleForWhatSection-e871fde362f1.html",
+      "hash": "e871fde362f1"
+    },
+    {
+      "name": "PsecTightSection",
+      "component": "src/recovered/components/privacy/PsecTightSection-93854af34dfd.mjs",
+      "markup": "src/recovered/components/privacy/PsecTightSection-93854af34dfd.html",
+      "hash": "93854af34dfd"
+    },
+    {
+      "name": "BoringInTheGoodWaySection",
+      "component": "src/recovered/components/security/BoringInTheGoodWaySection-994b7896fe84.mjs",
+      "markup": "src/recovered/components/security/BoringInTheGoodWaySection-994b7896fe84.html",
+      "hash": "994b7896fe84"
+    },
+    {
+      "name": "PsecLeadSection",
+      "component": "src/recovered/components/security/PsecLeadSection-f81ea81681f3.mjs",
+      "markup": "src/recovered/components/security/PsecLeadSection-f81ea81681f3.html",
+      "hash": "f81ea81681f3"
+    },
+    {
+      "name": "HowWeHandleYourDataSection",
+      "component": "src/recovered/components/security/HowWeHandleYourDataSection-825961baab01.mjs",
+      "markup": "src/recovered/components/security/HowWeHandleYourDataSection-825961baab01.html",
+      "hash": "825961baab01"
+    },
+    {
+      "name": "SubProcessorsSection",
+      "component": "src/recovered/components/security/SubProcessorsSection-fdd053c8ce94.mjs",
+      "markup": "src/recovered/components/security/SubProcessorsSection-fdd053c8ce94.html",
+      "hash": "fdd053c8ce94"
+    },
+    {
+      "name": "PsecSection",
+      "component": "src/recovered/components/security/PsecSection-a61214f86004.mjs",
+      "markup": "src/recovered/components/security/PsecSection-a61214f86004.html",
+      "hash": "a61214f86004"
+    },
+    {
+      "name": "CommonQuestionsFromSecurityReviewsSection",
+      "component": "src/recovered/components/security/CommonQuestionsFromSecurityReviewsSection-ae53f4902792.mjs",
+      "markup": "src/recovered/components/security/CommonQuestionsFromSecurityReviewsSection-ae53f4902792.html",
+      "hash": "ae53f4902792"
+    },
+    {
+      "name": "PsecTightSection",
+      "component": "src/recovered/components/security/PsecTightSection-848918501228.mjs",
+      "markup": "src/recovered/components/security/PsecTightSection-848918501228.html",
+      "hash": "848918501228"
+    },
+    {
+      "name": "AllSystemsOperationalSection",
+      "component": "src/recovered/components/status/AllSystemsOperationalSection-02a5859672ab.mjs",
+      "markup": "src/recovered/components/status/AllSystemsOperationalSection-02a5859672ab.html",
+      "hash": "02a5859672ab"
+    },
+    {
+      "name": "PsecLeadSection",
+      "component": "src/recovered/components/status/PsecLeadSection-bcc518c37c5d.mjs",
+      "markup": "src/recovered/components/status/PsecLeadSection-bcc518c37c5d.html",
+      "hash": "bcc518c37c5d"
+    },
+    {
+      "name": "PsecTightSection",
+      "component": "src/recovered/components/status/PsecTightSection-94b72cf49f6f.mjs",
+      "markup": "src/recovered/components/status/PsecTightSection-94b72cf49f6f.html",
+      "hash": "94b72cf49f6f"
+    },
+    {
+      "name": "ServicesSection",
+      "component": "src/recovered/components/status/ServicesSection-95374338df91.mjs",
+      "markup": "src/recovered/components/status/ServicesSection-95374338df91.html",
+      "hash": "95374338df91"
+    },
+    {
+      "name": "IncidentHistorySection",
+      "component": "src/recovered/components/status/IncidentHistorySection-ee39f9187bf4.mjs",
+      "markup": "src/recovered/components/status/IncidentHistorySection-ee39f9187bf4.html",
+      "hash": "ee39f9187bf4"
+    },
+    {
+      "name": "PsecTightSection",
+      "component": "src/recovered/components/status/PsecTightSection-6c64a0eee9cc.mjs",
+      "markup": "src/recovered/components/status/PsecTightSection-6c64a0eee9cc.html",
+      "hash": "6c64a0eee9cc"
+    },
+    {
+      "name": "TermsOfServiceSection",
+      "component": "src/recovered/components/terms/TermsOfServiceSection-d95ddd1d9787.mjs",
+      "markup": "src/recovered/components/terms/TermsOfServiceSection-d95ddd1d9787.html",
+      "hash": "d95ddd1d9787"
+    },
+    {
+      "name": "1TheAgreementSection",
+      "component": "src/recovered/components/terms/1TheAgreementSection-41fa95ddee95.mjs",
+      "markup": "src/recovered/components/terms/1TheAgreementSection-41fa95ddee95.html",
+      "hash": "41fa95ddee95"
+    },
+    {
+      "name": "PsecTightSection",
+      "component": "src/recovered/components/terms/PsecTightSection-bf5c46a3aa16.mjs",
+      "markup": "src/recovered/components/terms/PsecTightSection-bf5c46a3aa16.html",
+      "hash": "bf5c46a3aa16"
+    }
+  ],
+  "routes": {
+    "/about": "About",
+    "/api": "Api",
+    "/blog": "Blog",
+    "/careers": "Careers",
+    "/changelog": "Changelog",
+    "/contact": "Contact",
+    "/docs": "Docs",
+    "/features": "Features",
+    "/how-it-works": "HowItWorks",
+    "/": "Home",
+    "/pricing": "Pricing",
+    "/privacy": "Privacy",
+    "/security": "Security",
+    "/status": "Status",
+    "/terms": "Terms"
+  }
+}

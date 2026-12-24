@@ -1,0 +1,34 @@
+/* ============================================================
+     5 · scroll-driven product tour (landing page)
+     ============================================================ */
+  var heroStage = document.getElementById('heroStage');
+  var tourWrap = document.getElementById('tourWrap');
+  var steps = $$('.step');
+  var visuals = $$('.vis');
+  var bars = steps.map(function (s) { return s.querySelector('.step-bar i'); });
+  var activeStep = -1;
+
+  function setStep(i) {
+    if (i === activeStep) return;
+    activeStep = i;
+    steps.forEach(function (s, n) { s.classList.toggle('is-active', n === i); });
+    visuals.forEach(function (v, n) { v.classList.toggle('is-active', n === i); });
+  }
+
+  function updateTour() {
+    if (!tourWrap || mqStack.matches) return;
+    var r = tourWrap.getBoundingClientRect();
+    var total = r.height - window.innerHeight;
+    if (total <= 0) return;
+    var p = clamp(-r.top / total, 0, 1);
+    var raw = p * steps.length;
+    var i = clamp(Math.floor(raw), 0, steps.length - 1);
+    var local = clamp(raw - i, 0, 1);
+    setStep(i);
+    bars.forEach(function (bar, n) {
+      if (!bar) return;
+      bar.style.width = (n < i ? 100 : n === i ? local * 100 : 0) + '%';
+    });
+  }
+
+  

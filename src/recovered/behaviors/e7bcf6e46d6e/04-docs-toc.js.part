@@ -1,0 +1,40 @@
+/* ============================================================
+     4 · docs / api table of contents
+     ============================================================ */
+  var tocLinks = $$('.toc a').filter(function (a) {
+    return (a.getAttribute('href') || '').charAt(0) === '#';
+  });
+  var tocTargets = tocLinks.map(function (a) {
+    return document.getElementById(a.getAttribute('href').slice(1));
+  });
+  var tocLock = 0;
+
+  function markToc(i) {
+    tocLinks.forEach(function (a, n) { a.classList.toggle('on', n === i); });
+  }
+
+  /* the closest heading above the line wins — "the last one that
+     qualifies" breaks on api.html, where the menu is grouped and its
+     order is not the order the sections appear in */
+  function updateToc() {
+    if (!tocLinks.length || tocLock) return;
+    var best = -1, bestTop = -Infinity;
+    tocTargets.forEach(function (t, i) {
+      if (!t) return;
+      var top = t.getBoundingClientRect().top;
+      if (top <= 130 && top > bestTop) { bestTop = top; best = i; }
+    });
+    markToc(best < 0 ? 0 : best);
+  }
+
+  /* move the highlight on click instead of waiting for the scroll to
+     land — and hold it there while a smooth scroll is still travelling */
+  tocLinks.forEach(function (a, i) {
+    a.addEventListener('click', function () {
+      markToc(i);
+      clearTimeout(tocLock);
+      tocLock = setTimeout(function () { tocLock = 0; }, 700);
+    });
+  });
+
+  
