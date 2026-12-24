@@ -1,0 +1,36 @@
+{
+  "source": "Rendered homepage browser context",
+  "originalBundleModules": [],
+  "observedRoute": "/",
+  "unverifiedRoutes": [
+    "/features",
+    "/how-it-works",
+    "/pricing",
+    "/changelog",
+    "/about",
+    "/careers",
+    "/blog",
+    "/contact",
+    "/docs",
+    "/api",
+    "/status",
+    "/security",
+    "/privacy",
+    "/terms"
+  ],
+  "sections": {
+    "Navigation": "src/components/layout/Header.tsx",
+    "Hero": "src/components/sections/HeroSection.tsx",
+    "Dashboard": "src/components/dashboard/DashboardPreview.tsx",
+    "Sidebar": "src/components/dashboard/DashboardSidebar.tsx",
+    "Metrics": "src/components/dashboard/MetricCard.tsx",
+    "Active users": "src/components/dashboard/ActiveUsersChart.tsx",
+    "Activation paths": "src/components/dashboard/ActivationTable.tsx",
+    "Features": "src/components/sections/FeaturesSection.tsx",
+    "Workflow and funnel and retention": "src/components/sections/WorkflowSection.tsx",
+    "Testimonials": "src/components/sections/TestimonialsSection.tsx",
+    "Signup": "src/components/sections/SignupSection.tsx",
+    "Footer": "src/components/layout/Footer.tsx"
+  },
+  "classification": "INFERRED mapping from observed content; no original module names"
+}
